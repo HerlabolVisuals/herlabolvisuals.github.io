@@ -1,0 +1,1907 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Herlabol Visuals</title>
+<meta name="description" content="Herlabol Visuals — 1500+ motion graphics reels bundle, editing pack and graphic design pack, 100% free to download.">
+
+<link rel="icon" type="image/png" href="https://drive.google.com/thumbnail?id=12rg8vrhPV4Cq0iQ42p00adI4nf-nnTrw&sz=w64">
+<link rel="apple-touch-icon" href="https://drive.google.com/thumbnail?id=12rg8vrhPV4Cq0iQ42p00adI4nf-nnTrw&sz=w180">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+<style>
+@property --ang{syntax:'<angle>';initial-value:0deg;inherits:false}
+:root{
+--bg:#08061A;--bg-soft:#110D2B;--surface:rgba(30,22,66,.55);--surface-hi:rgba(52,40,108,.7);
+--border:rgba(165,145,255,.16);--border-hi:rgba(0,229,255,.5);
+--text:#F5F2FF;--text-dim:#B6ADD9;--text-faint:#7D74A8;
+--violet:#8B5CFF;--pink:#FF3D81;--amber:#FFD93D;--teal:#2EF2D0;--cyan:#00E5FF;--red:#FF6B7A;--blue:#5AA7FF;
+--grad:linear-gradient(110deg,#00E5FF 0%,#8B5CFF 50%,#FF3D81 100%);
+--font-display:'Unbounded','Manrope',system-ui,sans-serif;--font-body:'Manrope',system-ui,sans-serif;--font-mono:'JetBrains Mono',ui-monospace,monospace;
+--r-md:18px;--r-lg:28px;--ease:cubic-bezier(.16,.84,.44,1);--spring:cubic-bezier(.34,1.56,.64,1);
+--shadow-lg:0 24px 70px -24px rgba(0,0,0,.8),0 0 40px -10px rgba(139,92,255,.35);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}}
+body{background:var(--bg);color:var(--text);font-family:var(--font-body);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer}
+[data-lucide]{width:1em;height:1em;stroke-width:2}
+::selection{background:var(--pink);color:#fff}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:var(--bg-soft)}
+::-webkit-scrollbar-thumb{background:linear-gradient(var(--violet),var(--pink));border-radius:10px}
+
+/* ambient */
+.ambient{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
+.ambient::before{content:"";position:absolute;inset:-40px;background-image:radial-gradient(rgba(190,170,255,.28) 1px,transparent 1.5px);background-size:30px 30px;-webkit-mask-image:radial-gradient(ellipse at 50% 25%,#000,transparent 75%);mask-image:radial-gradient(ellipse at 50% 25%,#000,transparent 75%);animation:gridDrift 24s linear infinite}
+@keyframes gridDrift{to{transform:translate(30px,30px)}}
+.blob{position:absolute;border-radius:50%;filter:blur(100px);opacity:.34;will-change:transform}
+.blob-1{width:520px;height:520px;background:#5B3DFF;top:-160px;left:-120px;animation:f1 22s ease-in-out infinite}
+.blob-2{width:460px;height:460px;background:#FF3D81;top:25%;right:-170px;opacity:.26;animation:f2 26s ease-in-out infinite}
+.blob-3{width:440px;height:440px;background:#00C8E8;bottom:-190px;left:28%;opacity:.22;animation:f3 30s ease-in-out infinite}
+@keyframes f1{50%{transform:translate(90px,60px) scale(1.1)}}
+@keyframes f2{50%{transform:translate(-80px,90px) scale(.9)}}
+@keyframes f3{50%{transform:translate(60px,-80px) scale(1.12)}}
+.grain{position:absolute;inset:0;opacity:.03;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(var(--sp,0));background:var(--grad);z-index:500;box-shadow:0 0 14px var(--cyan)}
+.cursor-glow{position:fixed;width:440px;height:440px;border-radius:50%;pointer-events:none;z-index:-1;left:var(--cx,60%);top:var(--cy,25%);transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(0,229,255,.14),rgba(139,92,255,.1) 40%,transparent 68%)}
+@media (hover:none){.cursor-glow{display:none}}
+
+/* type */
+h1,h2,h3,.brand-name{font-family:var(--font-display);font-weight:700;letter-spacing:-.03em}
+.grad-text,.brand-name em{background:var(--grad);background-size:220% 220%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:gShift 5s ease infinite}
+.brand-name em{font-style:normal}
+@keyframes gShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);font-size:.78rem;color:var(--text-dim);margin-bottom:20px;padding:7px 14px;border:1px solid var(--border);border-radius:100px;background:var(--surface);backdrop-filter:blur(10px)}
+.eyebrow .dot{position:relative;width:8px;height:8px;border-radius:50%;background:var(--teal);box-shadow:0 0 12px var(--teal)}
+.eyebrow .dot::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--teal);animation:ping 1.8s ease-out infinite}
+@keyframes ping{to{transform:scale(3.2);opacity:0}}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:100px;font-weight:700;font-size:.95rem;white-space:nowrap;transition:transform .3s var(--spring),box-shadow .35s var(--ease),border-color .3s,background .3s}
+.btn [data-lucide]{width:18px;height:18px}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;transform:translateX(-130%) skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);animation:shine 4.5s ease-in-out infinite}
+@keyframes shine{0%,60%{transform:translateX(-130%) skewX(-20deg)}100%{transform:translateX(130%) skewX(-20deg)}}
+.btn:active,.icon-btn:active{transform:scale(.92)!important}
+.btn-primary{color:#0B0820;background:var(--grad);background-size:200% auto;box-shadow:0 10px 32px -10px rgba(139,92,255,.8)}
+.btn-primary:hover{background-position:right center;transform:translateY(-3px) scale(1.03);box-shadow:0 16px 40px -10px rgba(255,61,129,.7)}
+.btn-outline{border:1px solid var(--border-hi);background:rgba(20,16,50,.5);backdrop-filter:blur(10px)}
+.btn-outline:hover{transform:translateY(-3px);box-shadow:0 0 28px -4px rgba(0,229,255,.45);border-color:var(--cyan)}
+.btn-ghost{border:1px solid var(--border);color:var(--text-dim);font-size:.85rem;padding:9px 16px;background:var(--surface)}
+.btn-ghost:hover{color:var(--text);border-color:var(--cyan);transform:translateY(-2px)}
+.btn-ghost::before{display:none}
+.btn-block{width:100%;justify-content:center}
+.btn-sm{padding:9px 16px;font-size:.85rem}
+.icon-btn{position:relative;overflow:hidden;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--surface);border:1px solid var(--border);color:var(--text-dim);flex-shrink:0;transition:transform .3s var(--spring),color .25s,border-color .25s,background .25s,box-shadow .25s}
+.icon-btn:hover{color:var(--cyan);background:var(--surface-hi);border-color:var(--cyan);transform:translateY(-2px) rotate(-6deg);box-shadow:0 0 18px -4px var(--cyan)}
+.ripple{position:absolute;border-radius:50%;pointer-events:none;background:rgba(255,255,255,.5);transform:scale(0);animation:rip .65s ease-out forwards}
+@keyframes rip{to{transform:scale(1);opacity:0}}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 20px}
+.nav-inner{max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:9px 16px;border-radius:100px;background:rgba(10,7,30,.72);border:1px solid var(--border);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 12px 40px rgba(0,0,0,.35);transition:border-color .3s}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-logo{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--violet),0 0 20px rgba(139,92,255,.6);animation:logoPulse 3s ease-in-out infinite}
+@keyframes logoPulse{50%{box-shadow:0 0 0 2px var(--cyan),0 0 26px rgba(0,229,255,.7)}}
+.brand-name{font-size:1rem}
+.nav-links{display:flex;align-items:center;gap:6px;font-size:.88rem;font-weight:600;color:var(--text-dim)}
+.nav-links a,.nav-link-btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:7px;padding:9px 15px;border-radius:100px;transition:color .25s,background .25s,transform .25s var(--spring)}
+.nav-links a:hover,.nav-link-btn:hover{color:var(--text);background:var(--surface-hi);transform:translateY(-2px)}
+.nav-links [data-lucide]{width:15px;height:15px}
+.nav-link-btn [data-lucide]{color:var(--amber)}
+.fav-count{background:var(--grad);color:#0B0820;font-family:var(--font-mono);font-size:.68rem;font-weight:700;padding:1px 7px;border-radius:20px;min-width:19px;text-align:center}
+.nav-actions{display:flex;align-items:center;gap:10px}
+.hamburger{display:none;flex-direction:column;gap:5px;width:38px;height:38px;align-items:center;justify-content:center;border-radius:50%;background:var(--surface);border:1px solid var(--border)}
+.hamburger span{width:18px;height:2px;background:var(--text);border-radius:2px;transition:transform .35s var(--spring),opacity .3s}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0)}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{position:fixed;top:78px;left:14px;right:14px;z-index:99;background:rgba(14,10,38,.97);border:1px solid var(--border-hi);border-radius:22px;backdrop-filter:blur(22px);padding:10px;display:flex;flex-direction:column;gap:3px;transform:translateY(-16px) scale(.96);opacity:0;pointer-events:none;transition:all .35s var(--spring);box-shadow:var(--shadow-lg)}
+.mobile-menu.open{transform:none;opacity:1;pointer-events:auto}
+.mobile-menu a,.mobile-menu button{padding:14px 16px;border-radius:14px;font-weight:600;text-align:left;display:flex;justify-content:space-between;align-items:center;transition:background .2s,transform .2s}
+.mobile-menu a:active,.mobile-menu button:active{transform:scale(.97)}
+.mobile-menu a:hover,.mobile-menu button:hover{background:var(--surface-hi)}
+.mi{display:flex;align-items:center;gap:12px}
+.mi [data-lucide]{width:18px;height:18px;color:var(--cyan)}
+
+/* hero */
+.hero{position:relative;max-width:1280px;margin:0 auto;padding:160px 24px 0;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.hero-inner{max-width:680px}
+.hero-title{font-size:clamp(1.7rem,6.6vw,3.3rem);line-height:1.1;margin-bottom:22px;overflow-wrap:anywhere}
+.hero-sub{font-size:clamp(.98rem,1.5vw,1.1rem);color:var(--text-dim);max-width:560px;margin-bottom:32px;line-height:1.8}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:40px}
+.instagram-mark{width:20px;height:20px;flex:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:12px}
+.stat{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:12px 18px 12px 14px;border:1px solid var(--border);border-radius:18px;background:var(--surface);backdrop-filter:blur(10px);transition:transform .35s var(--spring),border-color .3s,box-shadow .3s}
+.stat:hover{transform:translateY(-4px) rotate(-1deg);border-color:var(--cyan);box-shadow:0 10px 30px -10px rgba(0,229,255,.5)}
+.stat>[data-lucide]{grid-row:1/3;width:38px;height:38px;padding:9px;border-radius:12px;background:var(--grad);color:#0B0820;animation:bob 3.4s ease-in-out infinite}
+.stat:nth-child(2)>[data-lucide]{animation-delay:-1.1s}.stat:nth-child(3)>[data-lucide]{animation-delay:-2.2s}
+@keyframes bob{50%{transform:translateY(-4px) rotate(6deg)}}
+.stat-num{font-family:var(--font-display);font-size:.98rem;font-weight:600;line-height:1.2}
+.stat-label{font-size:.7rem;color:var(--text-faint);font-family:var(--font-mono)}
+.marquee{grid-column:1/-1;margin-top:36px;overflow:hidden;padding:14px 0;border-radius:18px;background:var(--grad);background-size:200% auto;animation:gShift 8s ease infinite;transform:rotate(-1deg);box-shadow:0 14px 40px -14px rgba(139,92,255,.7)}
+.marquee-track{display:flex;gap:22px;width:max-content;animation:marquee 26s linear infinite;font-family:var(--font-mono);font-size:.88rem;font-weight:700;color:#0B0820;white-space:nowrap}
+.marquee:hover .marquee-track{animation-play-state:paused}
+.marquee-track .sep{display:inline-block;animation:spin 4s linear infinite}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* studio visual */
+.hero-visual{position:relative;perspective:1200px}
+.studio{position:relative;border-radius:24px;background:linear-gradient(160deg,rgba(26,19,64,.95),rgba(12,9,32,.95));border:1px solid var(--border);box-shadow:var(--shadow-lg);overflow:hidden;animation:hover 6s ease-in-out infinite}
+@keyframes hover{50%{transform:translateY(-12px) rotateX(2deg) rotateY(-3deg)}}
+.studio-bar{display:flex;align-items:center;gap:7px;padding:12px 16px;border-bottom:1px solid var(--border);font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim)}
+.wd{width:10px;height:10px;border-radius:50%;background:#FF5F7A}.wd:nth-child(2){background:#FFD93D}.wd:nth-child(3){background:#2EF2D0}
+.studio-title{margin-left:8px;flex:1}
+.timecode{color:var(--cyan);padding:3px 9px;border-radius:8px;background:rgba(0,229,255,.1)}
+.studio-screen{position:relative;height:210px;margin:14px;border-radius:16px;overflow:hidden;background:conic-gradient(from var(--ang),#2B1B7A,#0A7EA0,#8B2BC9,#FF3D81,#2B1B7A);animation:spinAng 9s linear infinite;display:grid;place-items:center}
+@keyframes spinAng{to{--ang:360deg}}
+.studio-screen::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%,rgba(8,6,26,.85),transparent 70%)}
+.play-orb{position:relative;z-index:2;width:68px;height:68px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.4);animation:orb 2.4s ease-in-out infinite}
+.play-orb [data-lucide]{width:28px;height:28px;color:#fff;fill:#fff;margin-left:3px}
+@keyframes orb{0%,100%{box-shadow:0 0 0 0 rgba(255,255,255,.4)}50%{box-shadow:0 0 0 18px rgba(255,255,255,0);transform:scale(1.07)}}
+.fchip{position:absolute;z-index:3;width:42px;height:42px;display:grid;place-items:center;border-radius:13px;background:rgba(8,6,26,.7);border:1px solid rgba(255,255,255,.25);backdrop-filter:blur(8px);animation:bob 4s ease-in-out infinite}
+.fchip [data-lucide]{width:20px;height:20px}
+.f1{top:16px;left:18px;color:var(--pink)}.f2{top:24px;right:20px;color:var(--cyan);animation-delay:-1s}.f3{bottom:22px;left:30px;color:var(--amber);animation-delay:-2s}.f4{bottom:30px;right:26px;color:var(--teal);animation-delay:-3s}
+.tracks{position:relative;padding:4px 14px 18px}
+.track{display:flex;align-items:center;gap:8px;height:34px}
+.tl{width:30px;flex:none;display:grid;place-items:center;color:var(--text-faint)}.tl [data-lucide]{width:15px;height:15px}
+.lane{position:relative;flex:1;height:22px;border-radius:7px;background:rgba(255,255,255,.04)}
+.clip{position:absolute;top:2px;bottom:2px;left:var(--l);width:var(--w);border-radius:6px;opacity:.92;transition:filter .3s}
+.clip::after{content:"";position:absolute;right:8px;top:50%;width:7px;height:7px;background:#fff;transform:translateY(-50%) rotate(45deg);animation:kf 2s ease-in-out infinite}
+@keyframes kf{50%{transform:translateY(-50%) rotate(225deg) scale(1.4);opacity:.6}}
+.c-cy{background:linear-gradient(90deg,#00B8D4,#00E5FF)}.c-vi{background:linear-gradient(90deg,#6A3DFF,#A17BFF)}.c-pk{background:linear-gradient(90deg,#E0226A,#FF3D81)}.c-am{background:linear-gradient(90deg,#E5B500,#FFD93D)}
+.scrub{position:absolute;top:0;bottom:12px;left:52px;right:14px;pointer-events:none}
+.playhead{position:absolute;top:0;bottom:0;width:2px;background:#fff;box-shadow:0 0 14px #fff,0 0 28px var(--cyan);left:0}
+.playhead::before{content:"";position:absolute;top:-2px;left:-5px;border:6px solid transparent;border-top:9px solid #fff}
+
+/* reveal */
+[data-reveal]{opacity:0;translate:0 28px;transition:opacity .8s var(--ease),translate .8s var(--ease)}
+[data-reveal].in-view{opacity:1;translate:0 0}
+
+/* bundles */
+.bundles{max-width:1280px;margin:0 auto;padding:120px 24px 60px}
+.section-head{max-width:700px;margin-bottom:52px}
+.section-head h2{font-size:clamp(1.45rem,3.4vw,2.3rem);line-height:1.2;margin-bottom:16px}
+.section-sub{color:var(--text-dim);line-height:1.8}
+.bundle-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.bundle-card{--accent:#8B5CFF;position:relative;border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(160deg,rgba(30,22,68,.9),rgba(12,9,32,.95));border:1px solid var(--border);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .3s var(--ease),box-shadow .4s,border-color .4s,opacity .8s var(--ease),translate .8s var(--ease)}
+.bundle-card[data-bundle="motion"]{--accent:#FF3D81}.bundle-card[data-bundle="editing"]{--accent:#00E5FF}.bundle-card[data-bundle="graphic"]{--accent:#FFD93D}
+.bundle-card:hover{--ty:-10px;border-color:var(--accent);box-shadow:0 30px 70px -26px var(--accent),0 0 0 1px var(--accent)}
+.bundle-card::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:2px;z-index:4;pointer-events:none;background:conic-gradient(from var(--ang),transparent 0 62%,var(--accent) 82%,transparent);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:spinAng 5s linear infinite}
+.bundle-card::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.12),transparent 60%)}
+.bundle-card:hover::after{opacity:1}
+.bundle-thumb{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--bg-soft)}
+.bundle-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .5s}
+.bundle-card:hover .bundle-thumb img{transform:scale(1.1) rotate(1deg);filter:saturate(1.2)}
+.bundle-thumb::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(8,6,26,.95),transparent 55%)}
+.bundle-badge{position:absolute;top:14px;left:14px;z-index:3;display:flex;align-items:center;gap:7px;padding:8px 14px;border-radius:100px;background:rgba(8,6,26,.7);border:1px solid var(--accent);backdrop-filter:blur(10px);font-size:.76rem;font-family:var(--font-mono);font-weight:700;animation:bob 4.5s ease-in-out infinite}
+.bundle-badge [data-lucide]{width:14px;height:14px;color:var(--accent)}
+.bundle-body{position:relative;padding:22px 22px 24px}
+.bundle-body::before{content:"";position:absolute;top:0;left:22px;width:54px;height:4px;border-radius:0 0 6px 6px;background:var(--accent);box-shadow:0 0 16px var(--accent);transition:width .5s var(--ease)}
+.bundle-card:hover .bundle-body::before{width:calc(100% - 44px)}
+.bundle-body h3{font-size:1.05rem;line-height:1.3;margin:6px 0 10px}
+.bundle-body p{color:var(--text-dim);font-size:.9rem;margin-bottom:20px;min-height:46px}
+.bundle-card .btn-primary{background-image:linear-gradient(110deg,var(--accent),#8B5CFF 140%);box-shadow:0 10px 28px -10px var(--accent)}
+
+/* footer */
+.footer{max-width:1280px;margin:0 auto;padding:70px 24px 30px}
+.footer-inner{display:flex;justify-content:space-between;align-items:flex-start;gap:34px;flex-wrap:wrap;padding:30px;border:1px solid var(--border);border-radius:var(--r-lg);background:linear-gradient(160deg,rgba(30,22,68,.7),rgba(12,9,32,.8))}
+.footer-brand{display:flex;align-items:flex-start;gap:14px;max-width:460px}
+.footer-brand img{width:48px;height:48px;border-radius:50%;box-shadow:0 0 0 2px var(--violet),0 0 22px rgba(139,92,255,.5);flex:none}
+.footer-brand p{color:var(--text-dim);font-size:.85rem;margin-top:6px}
+.footer-contact{display:flex;flex-direction:column;gap:10px}
+.contact-link{display:flex;align-items:center;gap:12px;padding:10px 18px;border-radius:100px;border:1px solid var(--border);background:var(--surface);color:var(--text-dim);font-size:.9rem;font-weight:600;transition:transform .35s var(--spring),color .25s,border-color .25s,box-shadow .25s}
+.contact-link:hover{color:var(--text);border-color:var(--cyan);transform:translateX(6px) scale(1.02);box-shadow:0 0 24px -6px var(--cyan)}
+.contact-link:active{transform:scale(.96)}
+.contact-link [data-lucide]{width:18px;height:18px;color:var(--cyan)}
+.footer-bottom{padding-top:24px;text-align:center;font-size:.78rem;color:var(--text-faint);font-family:var(--font-mono)}
+
+/* overlays */
+.overlay{position:fixed;inset:0;z-index:200;background:radial-gradient(ellipse at 50% -10%,rgba(91,61,255,.25),transparent 55%),var(--bg);opacity:0;pointer-events:none;transform:translateY(40px) scale(.98);transition:opacity .45s var(--ease),transform .5s var(--spring);overflow-y:auto}
+.overlay.open{opacity:1;pointer-events:auto;transform:none}
+.overlay-inner{max-width:1280px;margin:0 auto;padding:20px 24px 80px}
+.overlay-head{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:14px;padding:14px 0;background:linear-gradient(var(--bg) 70%,transparent)}
+.breadcrumbs{flex:1;display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.9rem;color:var(--text-dim);overflow:hidden}
+.breadcrumbs button{color:var(--text-dim);display:flex;align-items:center;gap:6px;padding:6px 10px;border-radius:10px;transition:color .2s,background .2s,transform .2s var(--spring)}
+.breadcrumbs button:hover{color:var(--text);background:var(--surface-hi);transform:translateY(-2px)}
+.breadcrumbs button.current{color:var(--cyan);font-weight:700}
+.crumb-sep{color:var(--text-faint)}
+.breadcrumbs [data-lucide]{width:15px;height:15px;color:var(--amber)}
+.search-container{margin:16px 0 28px;position:relative;max-width:460px}
+.search-wrapper{position:relative;display:flex;align-items:center}
+.search-icon{position:absolute;left:16px;color:var(--text-faint);transition:color .3s;pointer-events:none;width:18px;height:18px}
+.search-input{width:100%;padding:14px 46px 14px 48px;background:rgba(20,15,50,.8);border:1px solid var(--border);border-radius:100px;color:var(--text);font-family:var(--font-body);font-size:.92rem;outline:none;transition:all .3s var(--ease)}
+.search-input:focus{border-color:var(--cyan);box-shadow:0 0 0 4px rgba(0,229,255,.12),0 0 30px -6px rgba(0,229,255,.4)}
+.search-input:focus+.search-icon{color:var(--cyan)}
+.search-clear{position:absolute;right:14px;color:var(--text-faint);display:none;align-items:center;justify-content:center;padding:5px;border-radius:50%;transition:all .25s var(--spring)}
+.search-clear:hover{color:var(--text);background:var(--surface-hi);transform:rotate(90deg)}
+.search-clear [data-lucide]{width:14px;height:14px}
+.overlay-status{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:80px 0;color:var(--text-dim);text-align:center}
+.overlay-status.hidden{display:none}
+.spinner{width:42px;height:42px;border-radius:50%;border:3px solid var(--border);border-top-color:var(--cyan);border-right-color:var(--pink);animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.overlay-status [data-lucide]{width:40px;height:40px;color:var(--violet);animation:bob 3s ease-in-out infinite}
+.status-title{font-family:var(--font-display);font-weight:600;color:var(--text);font-size:1rem}
+
+/* files */
+.file-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.file-card{--tc:#8B5CFF;position:relative;background:linear-gradient(160deg,rgba(30,22,68,.85),rgba(12,9,32,.95));border:1px solid var(--border);border-radius:var(--r-md);overflow:hidden;transition:transform .35s var(--spring),border-color .3s,box-shadow .35s;opacity:0;animation:cardIn .55s var(--ease) forwards}
+@keyframes cardIn{from{opacity:0;transform:translateY(18px) scale(.96)}to{opacity:1;transform:none}}
+.file-card:hover{transform:translateY(-6px);border-color:var(--tc);box-shadow:0 18px 44px -16px var(--tc)}
+.file-card:active{transform:scale(.97)}
+.type-folder{--tc:#FFD93D}.type-video{--tc:#FF3D81}.type-image{--tc:#A17BFF}.type-audio{--tc:#2EF2D0}.type-pdf{--tc:#FF6B7A}.type-font{--tc:#5AA7FF}.type-archive{--tc:#C9A0FF}.type-psd,.type-plp{--tc:#00E5FF}.type-other{--tc:#7D74A8}
+.file-thumb{position:relative;display:grid;place-items:center;background:#0C0828;overflow:hidden;cursor:pointer}
+.file-thumb img{width:100%;height:auto;max-height:100%;object-fit:contain;transition:transform .5s var(--ease)}
+.file-card:hover .file-thumb img{transform:scale(1.05)}
+.file-thumb .type-icon{width:40px;height:40px;color:var(--tc);filter:drop-shadow(0 0 14px var(--tc));animation:bob 3.6s ease-in-out infinite}
+.file-thumb:not(:has(img)){aspect-ratio:1/1;background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--tc) 22%,transparent),#0C0828 70%)}
+.play-hint{position:absolute;inset:0;display:grid;place-items:center;background:rgba(8,6,26,0);transition:background .3s}
+.file-thumb:hover .play-hint{background:rgba(8,6,26,.5)}
+.play-hint [data-lucide]{width:34px;height:34px;opacity:0;transform:scale(.5) rotate(-20deg);transition:all .4s var(--spring);color:#fff;filter:drop-shadow(0 4px 14px rgba(0,0,0,.6))}
+.file-thumb:hover .play-hint [data-lucide]{opacity:1;transform:none}
+.shortcut-badge{display:none!important}
+.file-info{padding:12px 14px 6px}
+.file-name{font-size:.86rem;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:2px}
+.file-meta{font-size:.7rem;color:var(--tc);font-family:var(--font-mono);text-transform:uppercase}
+.file-actions{display:flex;gap:6px;padding:8px 12px 12px}
+.file-actions .icon-btn{width:34px;height:34px}
+.file-actions .icon-btn [data-lucide]{width:15px;height:15px}
+.fav-btn.is-fav{color:var(--amber);border-color:var(--amber);background:rgba(255,217,61,.14)}
+.fav-btn.is-fav [data-lucide]{fill:var(--amber);animation:starPop .6s var(--spring)}
+@keyframes starPop{0%{transform:scale(.3) rotate(-90deg)}60%{transform:scale(1.5) rotate(20deg)}100%{transform:none}}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:300;display:grid;place-items:center;padding:24px;opacity:0;pointer-events:none;transition:opacity .35s var(--ease)}
+.modal.open{opacity:1;pointer-events:auto}
+.modal-backdrop{position:absolute;inset:0;background:rgba(5,3,18,.85);backdrop-filter:blur(8px)}
+.modal-panel{position:relative;width:min(880px,100%);max-height:88vh;background:var(--bg-soft);border:1px solid var(--border-hi);border-radius:var(--r-lg);overflow:hidden;display:flex;flex-direction:column;transform:scale(.9) translateY(24px);transition:transform .45s var(--spring);box-shadow:var(--shadow-lg),0 0 60px -10px rgba(0,229,255,.3)}
+.modal.open .modal-panel{transform:none}
+.modal-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border)}
+.modal-name{font-weight:700;font-size:.95rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.modal-actions{display:flex;gap:8px;flex-shrink:0}
+.modal-body{padding:20px;overflow:auto;display:grid;place-items:center;min-height:220px}
+.modal-body img,.modal-body video{max-width:100%;max-height:64vh;border-radius:14px;display:block}
+.modal-body audio{width:100%;min-width:280px}
+.modal-body iframe{width:100%;height:64vh;border:none;border-radius:14px;background:#fff}
+.font-preview{width:100%;text-align:center;padding:30px 10px}
+.font-preview .sample-lg{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px;word-break:break-word}
+.font-preview .sample-sm{color:var(--text-dim);font-size:1rem}
+.unsupported-preview{display:flex;flex-direction:column;align-items:center;gap:14px;color:var(--text-dim);text-align:center;padding:30px}
+.unsupported-preview [data-lucide]{width:46px;height:46px;color:var(--violet)}
+
+/* psd / plp preview */
+.fp-wrap{width:100%;justify-self:stretch;text-align:left}
+.fp-status{display:flex;align-items:center;gap:12px;color:var(--text-dim);font-size:.9rem;padding:20px 0}
+.fp-spinner{width:18px;height:18px;border-radius:50%;border:2px solid var(--border);border-top-color:var(--cyan);animation:spin .7s linear infinite;flex-shrink:0}
+.fp-canvas-holder{display:flex;justify-content:center;align-items:center;background:repeating-conic-gradient(rgba(255,255,255,.06) 0% 25%,transparent 0% 50%) 50%/20px 20px;border:1px solid var(--border);border-radius:var(--r-md);padding:16px;overflow:auto;max-height:48vh;margin-bottom:16px}
+.fp-canvas-holder canvas{max-width:100%;box-shadow:0 8px 30px rgba(0,0,0,.4);background:#fff}
+.fp-info{margin-bottom:16px}
+.fp-info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;font-size:.78rem;color:var(--text-dim)}
+.fp-info-item{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:8px 12px}
+.fp-info-item b{display:block;font-size:.95rem;color:var(--text);margin-top:2px}
+.fp-layers,.fp-assets{margin-top:6px}
+.fp-layers-title,.fp-assets-title{font-size:.85rem;font-weight:700;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.fp-layers-title .tag,.fp-assets-title .tag{font-size:.68rem;padding:2px 8px;border-radius:100px;background:var(--surface-hi);color:var(--cyan)}
+.fp-layerlist{display:flex;flex-direction:column;gap:6px;max-height:260px;overflow-y:auto}
+.fp-layerrow{display:flex;align-items:center;gap:10px;border:1px solid var(--border);border-radius:12px;padding:8px 10px;cursor:pointer;background:var(--surface);font-size:.82rem;transition:background .2s,border-color .2s,transform .2s var(--spring)}
+.fp-layerrow:hover{background:var(--surface-hi);transform:translateX(4px)}
+.fp-layerrow.sel{border-color:var(--cyan);background:var(--surface-hi)}
+.fp-thumb{width:38px;height:38px;border:1px solid var(--border);border-radius:8px;background:repeating-conic-gradient(rgba(255,255,255,.06) 0% 25%,transparent 0% 50%) 50%/8px 8px;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
+.fp-thumb img{max-width:100%;max-height:100%;object-fit:contain}
+.fp-meta{flex:1;min-width:0}
+.fp-name{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fp-assetgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.fp-asset{border:1px solid var(--border);border-radius:10px;overflow:hidden;background:var(--surface);aspect-ratio:1;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .25s var(--spring)}
+.fp-asset:hover{transform:scale(1.06)}
+.fp-asset.sel{outline:2px solid var(--cyan)}
+.fp-asset img{max-width:100%;max-height:100%;object-fit:contain}
+.fp-note{font-size:.82rem;color:var(--text-dim);line-height:1.6;background:var(--surface);border-left:3px solid var(--amber);padding:10px 14px;border-radius:0 12px 12px 0}
+
+/* toast */
+.toast-stack{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:400;display:flex;flex-direction:column;gap:10px;align-items:center;pointer-events:none;width:max-content;max-width:calc(100vw - 24px)}
+.toast{display:flex;align-items:center;gap:10px;padding:12px 20px;border-radius:100px;background:rgba(14,10,38,.95);border:1px solid var(--border-hi);backdrop-filter:blur(14px);font-size:.86rem;font-weight:600;box-shadow:var(--shadow-lg);animation:toastIn .45s var(--spring)}
+.toast [data-lucide]{width:17px;height:17px;color:var(--teal)}
+.toast.err{border-color:var(--red)}.toast.err [data-lucide]{color:var(--red)}
+@keyframes toastIn{from{opacity:0;transform:translateY(24px) scale(.85)}to{opacity:1;transform:none}}
+.toast.leaving{animation:toastOut .3s var(--ease) forwards}
+@keyframes toastOut{to{opacity:0;transform:translateY(10px) scale(.92)}}
+
+/* responsive */
+@media (max-width:1020px){
+.hero{grid-template-columns:1fr;gap:40px}
+.hero-visual{max-width:560px}
+.bundle-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:760px){
+.nav{padding:10px}
+.nav-inner{border-radius:22px}
+.nav-links{display:none}
+.nav-actions .btn-ghost span:not(.ripple){display:none}
+.hamburger{display:flex}
+.hero{padding:128px 18px 0}
+.hero-cta{gap:10px;margin-bottom:30px}
+.hero-cta .btn{flex:1;justify-content:center;padding:13px 14px;font-size:.84rem}
+.stat{flex:1 1 100%}
+.studio-screen{height:170px}
+.marquee{margin-top:26px}
+.bundles{padding:84px 18px 40px}
+.section-head{margin-bottom:30px}
+.bundle-grid{grid-template-columns:1fr;gap:20px}
+.footer{padding:44px 18px 24px}
+.footer-inner{flex-direction:column;padding:22px}
+.contact-link{width:100%}
+.overlay-inner{padding:12px 14px 60px}
+.search-container{max-width:100%}
+.file-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.file-info{padding:10px 10px 4px}
+.file-actions{padding:6px 10px 10px;gap:5px}
+.file-actions .icon-btn{width:32px;height:32px}
+.modal{padding:10px}
+.modal-panel{max-height:92vh;border-radius:20px}
+.modal-head{padding:12px}
+.modal-actions{gap:5px}
+.modal-actions .icon-btn{width:36px;height:36px}
+.modal-body iframe,.modal-body video{height:44vh}
+}
+@media (max-width:380px){.brand-name{font-size:.82rem}.hero-cta{flex-direction:column}.hero-cta .btn{width:100%}}
+
+
+/* Folder cards feel like clear, tappable buttons */
+.file-thumb.folder-thumb{
+  min-height:118px;
+  aspect-ratio: 2.25 / 1;
+  background:linear-gradient(145deg,rgba(139,92,255,.20),rgba(12,8,40,.96));
+  border-bottom:1px solid color-mix(in srgb,var(--tc) 38%,transparent);
+  transition:background .25s,filter .25s;
+}
+.file-card:hover .file-thumb.folder-thumb{
+  background:linear-gradient(145deg,color-mix(in srgb,var(--tc) 28%,#17102f),rgba(12,8,40,.96));
+  filter:brightness(1.12);
+}
+.file-thumb.folder-thumb .type-icon{
+  width:54px;height:54px;padding:12px;
+  border:1px solid color-mix(in srgb,var(--tc) 55%,transparent);
+  border-radius:17px;
+  background:color-mix(in srgb,var(--tc) 13%,rgba(12,8,40,.9));
+  box-shadow:0 8px 24px -10px var(--tc);
+}
+.file-thumb.font-thumb img{display:none!important}
+.file-thumb.font-thumb .font-thumb-text{
+  display:-webkit-box;
+  opacity:1;
+  font-weight:700;
+}
+.file-thumb.font-thumb .type-icon{display:none!important}
+
+/* ===== NEW: font cards + preview navigation ===== */
+.font-thumb-text{display:none;width:100%;padding:18px 14px;text-align:center;font-size:clamp(1.15rem,2.4vw,1.6rem);line-height:1.25;color:var(--text);word-break:break-word;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;opacity:0;transition:opacity .4s var(--ease)}
+.file-thumb.font-ready .font-thumb-text{opacity:1}
+.file-thumb.font-thumb{aspect-ratio:1/1;display:grid;place-items:center}
+.file-thumb.font-thumb:not(:has(img)){background:radial-gradient(circle at 50% 50%,color-mix(in srgb,var(--tc) 22%,transparent),#0C0828 70%)}
+.file-thumb.font-ready .type-icon{display:none!important}
+.file-thumb.font-thumb .font-thumb-text{grid-area:1/1}
+.file-thumb.font-thumb .type-icon{grid-area:1/1}
+.file-thumb.font-thumb .play-hint{grid-area:1/1}
+.modal-count{font-family:var(--font-mono);font-size:.72rem;color:var(--text-dim);background:var(--surface);border:1px solid var(--border);padding:3px 10px;border-radius:100px;white-space:nowrap;flex-shrink:0}
+.modal-arrow{position:absolute;top:50%;z-index:3;width:48px;height:48px;margin-top:-24px;border-radius:50%;display:grid;place-items:center;background:rgba(14,10,38,.85);border:1px solid var(--border-hi);color:var(--text);backdrop-filter:blur(10px);box-shadow:var(--shadow-lg);transition:transform .3s var(--spring),background .2s,border-color .2s,opacity .2s}
+.modal-arrow:hover{background:var(--surface-hi);border-color:var(--cyan);transform:scale(1.1)}
+.modal-arrow:active{transform:scale(.94)}
+.modal-arrow[disabled]{opacity:.25;pointer-events:none}
+.modal-arrow [data-lucide]{width:22px;height:22px}
+.modal-arrow.prev{left:18px}.modal-arrow.next{right:18px}
+@media (hover:none) and (pointer:coarse){.modal-arrow{display:none}}
+@media (max-width:640px) and (hover:hover){.modal-arrow{width:40px;height:40px;margin-top:-20px}.modal-arrow.prev{left:4px}.modal-arrow.next{right:4px}}
+@keyframes slideFromRight{from{opacity:0;transform:translateX(50px)}to{opacity:1;transform:none}}
+@keyframes slideFromLeft{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:none}}
+.modal-body.slide-next{animation:slideFromRight .35s var(--ease)}
+.modal-body.slide-prev{animation:slideFromLeft .35s var(--ease)}
+.modal-panel{touch-action:pan-y}
+
+/* hero: single column now */
+.hero{grid-template-columns:1fr!important}
+.hero-inner{max-width:760px}
+/* loop line */
+.loopline{grid-column:1/-1;position:relative;margin-top:56px;padding:18px 0;border-radius:22px;overflow:hidden;
+background:linear-gradient(180deg,rgba(30,22,66,.65),rgba(14,10,38,.65));border:1px solid var(--border);
+backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 24px 60px -28px rgba(139,92,255,.55),inset 0 1px 0 rgba(255,255,255,.06);
+-webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);
+display:flex;flex-direction:column;gap:14px}
+.loopline::before,.loopline::after{content:"";position:absolute;left:0;right:0;height:2px;background:var(--grad);background-size:200% 100%;animation:gShift 6s ease infinite;opacity:.9;z-index:2}
+.loopline::before{top:0}.loopline::after{bottom:0}
+.loop-glow{position:absolute;top:0;bottom:0;width:30%;z-index:1;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(0,229,255,.12),transparent);animation:sweep 5s ease-in-out infinite}
+@keyframes sweep{0%{left:-30%}100%{left:100%}}
+.mq-row{overflow:hidden;position:relative}
+.mq-track{display:flex;width:max-content;animation:mqLeft 38s linear infinite;will-change:transform}
+.mq-b .mq-track{animation-name:mqRight;animation-duration:46s}
+.loopline:hover .mq-track{animation-play-state:paused}
+.mq-group{display:flex;align-items:center;gap:20px;padding-right:20px;flex-shrink:0}
+.mq-item{display:inline-flex;align-items:center;gap:10px;padding:9px 18px;border-radius:100px;border:1px solid var(--border);
+background:rgba(255,255,255,.04);font-family:var(--font-mono);font-size:.82rem;font-weight:700;color:var(--text);white-space:nowrap;
+transition:border-color .3s,background .3s,transform .3s var(--spring)}
+.mq-item i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--grad);color:#0B0820;font-size:14px;padding:5px;box-sizing:content-box;width:1em;height:1em}
+.mq-item:hover{border-color:var(--border-hi);background:rgba(0,229,255,.08);transform:translateY(-2px)}
+.mq-b .mq-item{color:var(--text-dim);font-weight:600}
+.mq-dot{width:6px;height:6px;border-radius:50%;background:var(--violet);box-shadow:0 0 12px var(--violet);flex-shrink:0}
+@keyframes mqLeft{to{transform:translateX(-50%)}}
+@keyframes mqRight{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media (max-width:760px){.loopline{margin-top:36px;padding:14px 0;gap:10px;border-radius:18px}.mq-item{padding:7px 14px;font-size:.74rem}.mq-group{gap:14px;padding-right:14px}}
+@media (prefers-reduced-motion:reduce){.mq-track,.loop-glow{animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- Ambient background -->
+<div class="ambient" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="grain"></div>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <img src="https://drive.google.com/thumbnail?id=12rg8vrhPV4Cq0iQ42p00adI4nf-nnTrw&sz=w128" alt="Herlabol Visuals logo" class="brand-logo" onerror="this.style.display='none'">
+      <span class="brand-name">Herlabol<em>Visuals</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#top" data-nav><i data-lucide="home"></i>Home</a>
+      <a href="#bundles" data-nav><i data-lucide="layers"></i>Bundles</a>
+      <button class="nav-link-btn" id="favNavBtn">
+        <i data-lucide="star"></i> Favorites <span class="fav-count" id="favCount">0</span>
+      </button>
+      <a href="#contact" data-nav><i data-lucide="mail"></i>Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <!-- Changed from WhatsApp to Google Drive Button -->
+      <a class="btn btn-ghost btn-sm" href="https://drive.google.com/drive/folders/1Vi-oeR7YwoyriQ1Y6sD4ofBTsGe5zDrB" target="_blank" rel="noopener">
+        <i data-lucide="hard-drive"></i><span>Google Drive</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#top" data-nav><span class="mi"><i data-lucide="home"></i>Home</span></a>
+  <a href="#bundles" data-nav><span class="mi"><i data-lucide="layers"></i>Bundles</span></a>
+  <button id="favNavBtnMobile"><span class="mi"><i data-lucide="star"></i>Favorites</span> <span class="fav-count" id="favCountMobile">0</span></button>
+  <a href="#contact" data-nav><span class="mi"><i data-lucide="mail"></i>Contact</span></a>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow" data-reveal><span class="dot"></span> 100% Free - No Signup - No Ads</p>
+      <h1 class="hero-title" data-reveal>
+        Herlabol Visuals<br>
+        <span class="grad-text">Digital Assets</span>
+      </h1>
+      <p class="hero-sub" data-reveal>
+        Herlabol Visuals Is Non-Profitable Website Which Is Helpful For Editors, Graphic Designers, Content Creators Etc. Herlabol Visuals Is Owned By Herlabol AKA Mohammad Maaz. 
+      </p>
+      <div class="hero-cta" data-reveal>
+        <a href="#bundles" class="btn btn-primary">
+          <i data-lucide="layout-grid"></i><span>Browse Bundles</span>
+        </a>
+        <!-- Fixed Instagram Embed Icon -->
+        <a href="https://instagram.com/herlabol_gaming" target="_blank" rel="noopener" class="btn btn-outline">
+          <svg class="instagram-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="ig-gradient" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFD776"/><stop offset=".45" stop-color="#F56040"/>
+    <stop offset="1" stop-color="#C13584"/>
+  </linearGradient></defs>
+  <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#ig-gradient)" stroke-width="2"/>
+  <circle cx="12" cy="12" r="4.1" fill="none" stroke="url(#ig-gradient)" stroke-width="2"/>
+  <circle cx="17.6" cy="6.6" r="1.2" fill="#F56040"/>
+</svg><span>Herlabol Gaming</span>
+        </a>
+      </div>
+
+      <div class="hero-stats" data-reveal>
+        <div class="stat"><i data-lucide="scissors"></i><span class="stat-num">Editing</span><span class="stat-label">Assets</span></div>
+        <div class="stat"><i data-lucide="palette"></i><span class="stat-num">Graphic Design</span><span class="stat-label">Assets</span></div>
+        <div class="stat"><i data-lucide="film"></i><span class="stat-num">1500+</span><span class="stat-label">Motion Graphics Reels</span></div>
+      </div>
+    </div>
+
+    <div class="loopline" aria-hidden="true">
+      <span class="loop-glow"></span>
+      <div class="mq-row mq-a"><div class="mq-track"><div class="mq-group"><span class="mq-item"><i data-lucide="badge-check"></i>100% Free</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="ban"></i>No Ads</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="user-x"></i>No Sign Up</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="download"></i>One Click Download</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="shield-check"></i>Copyright Free</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="film"></i>1500+ Reels</span><span class="mq-dot"></span></div><div class="mq-group" aria-hidden="true"><span class="mq-item"><i data-lucide="badge-check"></i>100% Free</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="ban"></i>No Ads</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="user-x"></i>No Sign Up</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="download"></i>One Click Download</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="shield-check"></i>Copyright Free</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="film"></i>1500+ Reels</span><span class="mq-dot"></span></div></div></div>
+      <div class="mq-row mq-b"><div class="mq-track"><div class="mq-group"><span class="mq-item"><i data-lucide="zap"></i>Instant Access</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="palette"></i>Graphic Design Assets</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="scissors"></i>Editing Pack</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="music"></i>Ready To Use</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="play"></i>Best Assets</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="smartphone"></i>High Quality Assets</span><span class="mq-dot"></span></div><div class="mq-group" aria-hidden="true"><span class="mq-item"><i data-lucide="zap"></i>Instant Access</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="palette"></i>Graphic Design Assets</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="scissors"></i>Editing Pack</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="music"></i>Ready To Use</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="youtube"></i>Best Assets</span><span class="mq-dot"></span><span class="mq-item"><i data-lucide="instagram"></i>High Quality Assets</span><span class="mq-dot"></span></div></div></div>
+    </div>
+  </section>
+
+<!-- BUNDLES -->
+  <section class="bundles" id="bundles">
+    <div class="section-head" data-reveal>
+      <p class="eyebrow"><span class="dot"></span> All Bundles</p>
+      <h2>Pick A Bundle, Preview Files, Download Instantly.</h2>
+      <p class="section-sub"> 1500+ Motion Graphics Reels Was Copyright Free And Ready To Use In YouTube, Instagram Etc. Editing & Graphic Design Assets Was Also Copyright Free And You Can Use It In Any Video.</p>
+    </div>
+
+    <div class="bundle-grid">
+      <article class="bundle-card" data-reveal data-bundle="motion">
+        <div class="bundle-thumb">
+          <img src="https://drive.google.com/thumbnail?id=1PU_dBRrHPKjSeVZLA0ZBfickUCzjoOLC&sz=w800" alt="1500+ Motion Graphics Reels Bundle thumbnail" loading="lazy">
+          <span class="bundle-badge"><i data-lucide="film"></i> 1500+ Reels</span>
+        </div>
+        <div class="bundle-body">
+          <h3>Motion Graphics Reels Bundle</h3>
+          <p>1500+ Ready To Upload Motion Graphics Reels For Instagram, YouTube Shorts And More.</p>
+          <button class="btn btn-primary btn-block open-bundle" data-bundle="motion">
+            <i data-lucide="folder-open"></i><span>Open Bundle</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="bundle-card" data-reveal data-bundle="editing">
+        <div class="bundle-thumb">
+          <img src="https://drive.google.com/thumbnail?id=1FtEBIDy-NLNp1ArqaCME7hS9sAmLj5-I&sz=w800" alt="Editing Pack thumbnail" loading="lazy">
+          <span class="bundle-badge"><i data-lucide="scissors"></i> Editing Pack</span>
+        </div>
+        <div class="bundle-body">
+          <h3>Editing Pack</h3>
+          <p>Alight Motion Templates, Transitions, Overlays, Green Screen Videos, Sound Effects, Background Musics And Many More</p>
+          <button class="btn btn-primary btn-block open-bundle" data-bundle="editing">
+            <i data-lucide="folder-open"></i><span>Open Pack</span>
+          </button>
+        </div>
+      </article>
+
+      <article class="bundle-card" data-reveal data-bundle="graphic">
+        <div class="bundle-thumb">
+          <img src="https://drive.google.com/thumbnail?id=1ZXuIPY8rdci3QaRUHyIkXLkUPbvzqHNT&sz=w800" alt="Graphic Design Pack thumbnail" loading="lazy">
+          <span class="bundle-badge"><i data-lucide="palette"></i> Graphic Design Pack</span>
+        </div>
+        <div class="bundle-body">
+          <h3>Graphic Design Pack</h3>
+          <p>Fonts, PSD Templates, PNGs, Pixellab Templates, PhotoShop Plugins, Backgrounds And Many More Design Assets To Build Your Visual Identity.</p>
+          <button class="btn btn-primary btn-block open-bundle" data-bundle="graphic">
+            <i data-lucide="folder-open"></i><span>Open Pack</span>
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <footer class="footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="https://drive.google.com/thumbnail?id=12rg8vrhPV4Cq0iQ42p00adI4nf-nnTrw&sz=w128" alt="Herlabol Visuals logo" onerror="this.style.display='none'">
+        <div>
+          <span class="brand-name">Herlabol<em>Visuals</em></span>
+          <p> If You Have Any Problems Related To Downloading Assets So You Can Contact Us &amp; If You Found Any Bug Please Contact Us To Fix Issues.</p>
+        </div>
+      </div>
+
+      <div class="footer-contact">
+        <a href="mailto:workzbymaaz@gmail.com" class="contact-link">
+          <i data-lucide="mail"></i><span>workzbymaaz@gmail.com</span>
+        </a>
+        <a href="https://wa.me/919927747063" target="_blank" rel="noopener" class="contact-link">
+          <i data-lucide="message-circle"></i><span>+91 99277 47063</span>
+        </a>
+        <a href="https://instagram.com/the_.maaz" target="_blank" rel="noopener" class="contact-link">
+          <svg class="instagram-mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+  <defs><linearGradient id="ig-gradient" x1="0" y1="1" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFD776"/><stop offset=".45" stop-color="#F56040"/>
+    <stop offset="1" stop-color="#C13584"/>
+  </linearGradient></defs>
+  <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#ig-gradient)" stroke-width="2"/>
+  <circle cx="12" cy="12" r="4.1" fill="none" stroke="url(#ig-gradient)" stroke-width="2"/>
+  <circle cx="17.6" cy="6.6" r="1.2" fill="#F56040"/>
+</svg><span>@the_.maaz</span>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>  <span id="year"></span> </span>
+    </div>
+  </footer>
+
+</main>
+
+<!-- BROWSER OVERLAY -->
+<section class="overlay" id="browserOverlay" aria-hidden="true">
+  <div class="overlay-inner">
+    <header class="overlay-head">
+      <button class="icon-btn" id="closeBrowser" aria-label="Close">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="breadcrumbs" id="breadcrumbs"></div>
+      <button class="icon-btn" id="refreshFolder" aria-label="Refresh">
+        <i data-lucide="refresh-cw"></i>
+      </button>
+    </header>
+
+    <div class="search-container">
+      <div class="search-wrapper">
+        <input type="text" id="overlaySearch" class="search-input" placeholder="Search files or packs...">
+        <i data-lucide="search" class="search-icon"></i>
+        <button id="clearSearch" class="search-clear" aria-label="Clear Search">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="overlay-status" id="overlayStatus"></div>
+
+    <div class="file-grid" id="fileGrid"></div>
+  </div>
+</section>
+
+<!-- FAVORITES OVERLAY -->
+<section class="overlay" id="favoritesOverlay" aria-hidden="true">
+  <div class="overlay-inner">
+    <header class="overlay-head">
+      <button class="icon-btn" id="closeFavorites" aria-label="Close">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="breadcrumbs"><i data-lucide="star"></i><span>Your Favorites</span></div>
+      <span style="width:44px"></span>
+    </header>
+    <div class="file-grid" id="favoritesGrid"></div>
+  </div>
+</section>
+
+<!-- PREVIEW MODAL -->
+<div class="modal" id="previewModal" aria-hidden="true">
+  <div class="modal-backdrop" id="modalBackdrop"></div>
+  <button class="modal-arrow prev" id="modalPrev" aria-label="Previous file"><i data-lucide="chevron-left"></i></button>
+  <button class="modal-arrow next" id="modalNext" aria-label="Next file"><i data-lucide="chevron-right"></i></button>
+  <div class="modal-panel">
+    <div class="modal-head">
+      <span class="modal-name" id="modalName"></span>
+      <span class="modal-count" id="modalCount" hidden></span>
+      <div class="modal-actions">
+        <button class="icon-btn" id="modalFav" aria-label="Favorite"><i data-lucide="star"></i></button>
+        <button class="icon-btn" id="modalDownload" aria-label="Download"><i data-lucide="download"></i></button>
+        <button class="icon-btn" id="modalClose" aria-label="Close"><i data-lucide="x"></i></button>
+      </div>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div class="toast-stack" id="toastStack"></div>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.js" onerror="this.onerror=null;this.src='https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.js'"></script>
+<script src="script.js"></script>
+<script>
+/* ===================================================================
+   Herlabol Visuals — app logic
+   Google Drive powered folder browser with preview, favorites &
+   direct download (no need to open Google Drive itself).
+=================================================================== */
+
+const DRIVE_API_KEY = 'AIzaSyCwsLuSGZEc4aXR_-nzE8IkTlvrPR6syls';
+
+const BUNDLES = {
+  motion:  { id: '1WQUBBlsRiJHPctv13ie7kI7ym72T12iz', name: '1500+ Motion Graphics Reels Bundle' },
+  editing: { id: '1k82acZh5FXtvW5tJAEpEqLnAKEmBR7Zz',  name: 'Editing Pack' },
+  graphic: { id: '1vADAyGoPX0IFibFNmlmPKp6kNRDUG9Cx',  name: 'Graphic Design Pack' },
+};
+
+const FOLDER_MIME = 'application/vnd.google-apps.folder';
+const SHORTCUT_MIME = 'application/vnd.google-apps.shortcut';
+
+/* ---------------- STATE ---------------- */
+const state = {
+  bundleKey: null,
+  stack: [],          // [{id, name}]
+  favorites: [],       // persisted list
+  cache: new Map(),    // folderId -> entries[]
+  currentEntries: [],  // Raw list for active active search filtering
+  previewList: [],     // files that can be swiped through in the preview popup
+  previewIndex: -1,
+  previewObjectUrl: null,
+  previewObjectUrls: new Set(),
+  previewSessionId: 0
+};
+
+/* ---------------- UTILITIES ---------------- */
+const $ = (sel, root = document) => root.querySelector(sel);
+const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+function mediaUrl(id) {
+  return `https://www.googleapis.com/drive/v3/files/${id}?alt=media&key=${DRIVE_API_KEY}`;
+}
+function exportDownloadUrl(id) {
+  return `https://drive.google.com/uc?id=${id}&export=download`;
+}
+function driveViewUrl(entry) {
+  return entry.type === 'folder'
+    ? `https://drive.google.com/drive/folders/${entry.id}`
+    : `https://drive.google.com/file/d/${entry.id}/view?usp=drivesdk`;
+}
+
+function classify(mimeType, name) {
+  const ext = (name.split('.').pop() || '').toLowerCase();
+  if (mimeType === FOLDER_MIME) return 'folder';
+  if (ext === 'psd' || ext === 'psb') return 'psd';
+  if (ext === 'plp') return 'plp';
+  if (mimeType.startsWith('image/')) return 'image';
+  if (mimeType.startsWith('video/')) return 'video';
+  if (mimeType.startsWith('audio/')) return 'audio';
+  if (mimeType === 'application/pdf') return 'pdf';
+  if (['ttf', 'otf', 'woff', 'woff2', 'eot'].includes(ext)) return 'font';
+  if (['zip', 'rar', '7z'].includes(ext)) return 'archive';
+  return 'other';
+}
+
+const ICONS = {
+  folder: 'folder', image: 'image', video: 'video', audio: 'music',
+  pdf: 'file-text', font: 'type', archive: 'archive', psd: 'layers', plp: 'layers', other: 'file',
+};
+
+function formatSize(bytes) {
+  if (!bytes) return '';
+  const n = Number(bytes);
+  if (n < 1024) return n + ' B';
+  if (n < 1024 ** 2) return (n / 1024).toFixed(1) + ' KB';
+  if (n < 1024 ** 2) return (n / 1024 ** 2).toFixed(1) + ' MB';
+  return (n / 1024 ** 3).toFixed(1) + ' GB';
+}
+
+function escapeHtml(s = '') {
+  return s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+/* ---------------- TOASTS ---------------- */
+function toast(msg, opts = {}) {
+  const stack = $('#toastStack');
+  const el = document.createElement('div');
+  el.className = 'toast' + (opts.error ? ' err' : '');
+  el.innerHTML = `<i data-lucide="${opts.error ? 'alert-circle' : (opts.icon || 'check-circle')}"></i><span></span>`;
+  el.querySelector('span').textContent = msg;
+  stack.appendChild(el);
+  if (window.lucide) lucide.createIcons({ nodes: [el] });
+  setTimeout(() => {
+    el.classList.add('leaving');
+    setTimeout(() => el.remove(), 320);
+  }, 2600);
+}
+
+/* ---------------- FAVORITES (persisted via localStorage) ---------------- */
+const FAV_KEY = 'hlb_favorites_v1';
+
+function loadFavorites() {
+  try {
+    const raw = localStorage.getItem(FAV_KEY);
+    state.favorites = raw ? JSON.parse(raw) : [];
+  } catch (e) {
+    state.favorites = [];
+  }
+}
+function persistFavorites() {
+  try { localStorage.setItem(FAV_KEY, JSON.stringify(state.favorites)); }
+  catch (e) { toast('Could not save favorite (storage blocked)', { error: true }); }
+  updateFavCount();
+}
+function isFavorited(id) {
+  return state.favorites.some(f => f.id === id);
+}
+function toggleFavorite(entry) {
+  const idx = state.favorites.findIndex(f => f.id === entry.id);
+  if (idx > -1) {
+    state.favorites.splice(idx, 1);
+    toast('Removed from favorites', { icon: 'star-off' });
+  } else {
+    state.favorites.unshift({
+      id: entry.id, name: entry.name, mimeType: entry.mimeType,
+      thumbnailLink: entry.thumbnailLink || null, type: entry.type,
+      bundleKey: state.bundleKey,
+    });
+    toast('Added to favorites', { icon: 'star' });
+  }
+  persistFavorites();
+  syncFavButtons(entry.id);
+  if ($('#favoritesOverlay').classList.contains('open')) renderFavorites();
+}
+function updateFavCount() {
+  $('#favCount').textContent = state.favorites.length;
+  $('#favCountMobile').textContent = state.favorites.length;
+}
+function syncFavButtons(id) {
+  $$(`.fav-btn[data-id="${id}"]`).forEach(btn => {
+    btn.classList.toggle('is-fav', isFavorited(id));
+  });
+  if ($('#modalFav').dataset.id === id) {
+    $('#modalFav').classList.toggle('is-fav', isFavorited(id));
+  }
+}
+
+/* ---------------- NETWORK RESILIENCE ---------------- */
+async function fetchWithRetry(url, options = {}, maxAttempts = 4) {
+  let lastError;
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 30000);
+    try {
+      const res = await fetch(url, { ...options, signal: options.signal || controller.signal });
+      clearTimeout(timeout);
+      if (res.ok) return res;
+      const body = await res.clone().json().catch(() => ({}));
+      const reason = body?.error?.errors?.[0]?.reason || body?.error?.status || '';
+      const retryable = [429, 500, 502, 503, 504].includes(res.status) ||
+        (res.status === 403 && /rateLimit|userRateLimit|backendError/i.test(reason + ' ' + (body?.error?.message || '')));
+      if (!retryable || attempt === maxAttempts - 1) return res;
+      lastError = new Error(body?.error?.message || `HTTP ${res.status}`);
+    } catch (err) {
+      clearTimeout(timeout);
+      lastError = err;
+      if (attempt === maxAttempts - 1) throw err;
+    }
+    const delay = Math.min(1000 * (2 ** attempt), 8000) + Math.floor(Math.random() * 300);
+    await new Promise(resolve => setTimeout(resolve, delay));
+  }
+  throw lastError || new Error('Network request failed');
+}
+
+async function runLimited(items, concurrency, worker) {
+  let next = 0;
+  const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+    while (next < items.length) {
+      const index = next++;
+      await worker(items[index]);
+    }
+  });
+  await Promise.all(workers);
+}
+
+/* ---------------- DRIVE API ---------------- */
+async function fetchFolderPage(folderId, pageToken = '') {
+  const fields = 'nextPageToken, files(id,name,mimeType,size,thumbnailLink,shortcutDetails(targetId,targetMimeType))';
+  const q = encodeURIComponent(`'${folderId}' in parents and trashed=false`);
+  // Fetch a moderate metadata page; later pages are requested as the visitor scrolls.
+  const url = `https://www.googleapis.com/drive/v3/files?q=${q}&key=${DRIVE_API_KEY}&fields=${encodeURIComponent(fields)}&pageSize=30&orderBy=folder,name${pageToken ? '&pageToken=' + encodeURIComponent(pageToken) : ''}`;
+  const res = await fetchWithRetry(url);
+  if (!res.ok) {
+    const errBody = await res.json().catch(() => ({}));
+    throw new Error(errBody?.error?.message || `Drive API error (${res.status})`);
+  }
+  const data = await res.json();
+  return {
+    entries: (data.files || []).map(resolveEntry),
+    nextPageToken: data.nextPageToken || ''
+  };
+}
+
+async function listFolder(folderId) {
+  const cached = state.cache.get(folderId);
+  if (cached && Date.now() - cached.savedAt < 5 * 60 * 1000) return cached;
+  if (cached) state.cache.delete(folderId);
+
+  const firstPage = await fetchFolderPage(folderId);
+  const folderData = {
+    entries: firstPage.entries,
+    nextPageToken: firstPage.nextPageToken,
+    savedAt: Date.now()
+  };
+  state.cache.set(folderId, folderData);
+  return folderData;
+}
+
+async function loadNextFolderPage(folderId, folderData) {
+  if (!folderData.nextPageToken) return false;
+
+  // Continue past an empty API page if Drive still supplies another token.
+  while (folderData.nextPageToken) {
+    const page = await fetchFolderPage(folderId, folderData.nextPageToken);
+    folderData.entries.push(...page.entries);
+    folderData.nextPageToken = page.nextPageToken;
+    folderData.savedAt = Date.now();
+    state.cache.set(folderId, folderData);
+
+    if (page.entries.length) return true;
+  }
+  return false;
+}
+
+/* Shortcuts don't carry the target file's thumbnailLink in the listing
+   response — only the shortcut object's own (usually empty) one. Fetch
+   the real target's thumbnailLink directly so previews render properly
+   instead of falling back to a plain type icon. */
+async function hydrateShortcutThumbnails(entries) {
+  const targets = entries.filter(e => e.isShortcut && !e.thumbnailLink && e.type !== 'folder');
+  if (!targets.length) return;
+  await runLimited(targets, 4, async (entry) => {
+    try {
+      const url = `https://www.googleapis.com/drive/v3/files/${entry.id}?fields=thumbnailLink&key=${DRIVE_API_KEY}`;
+      const res = await fetchWithRetry(url);
+      if (!res.ok) return;
+      const data = await res.json();
+      if (data.thumbnailLink) entry.thumbnailLink = data.thumbnailLink;
+    } catch (e) { /* silently keep icon fallback */ }
+  });
+}
+
+function resolveEntry(file) {
+  const isShortcut = file.mimeType === SHORTCUT_MIME;
+  const realId = isShortcut ? (file.shortcutDetails?.targetId || file.id) : file.id;
+  const realMime = isShortcut ? (file.shortcutDetails?.targetMimeType || 'application/octet-stream') : file.mimeType;
+  return {
+    id: realId,
+    driveEntryId: file.id,
+    name: file.name,
+    mimeType: realMime,
+    thumbnailLink: file.thumbnailLink || null,
+    size: file.size || null,
+    isShortcut,
+    type: classify(realMime, file.name),
+  };
+}
+
+/* ---------------- BROWSER OVERLAY ---------------- */
+function openBundle(key) {
+  state.bundleKey = key;
+  state.stack = [{ id: BUNDLES[key].id, name: BUNDLES[key].name }];
+  $('#browserOverlay').classList.add('open');
+  $('#browserOverlay').setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  resetSearchInput();
+  renderBreadcrumbs();
+  loadCurrentFolder();
+}
+function closeBrowser() {
+  $('#browserOverlay').classList.remove('open');
+  $('#browserOverlay').setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  resetSearchInput();
+}
+function navigateInto(entry) {
+  state.stack.push({ id: entry.id, name: entry.name });
+  resetSearchInput();
+  renderBreadcrumbs();
+  loadCurrentFolder();
+}
+function navigateToCrumb(index) {
+  state.stack = state.stack.slice(0, index + 1);
+  resetSearchInput();
+  renderBreadcrumbs();
+  loadCurrentFolder();
+}
+function renderBreadcrumbs() {
+  const el = $('#breadcrumbs');
+  el.innerHTML = '';
+  state.stack.forEach((crumb, i) => {
+    if (i > 0) {
+      const sep = document.createElement('span');
+      sep.className = 'crumb-sep';
+      sep.textContent = '/';
+      el.appendChild(sep);
+    }
+    const btn = document.createElement('button');
+    const isLast = i === state.stack.length - 1;
+    btn.className = isLast ? 'current' : '';
+    if (i === 0) btn.innerHTML = `<i data-lucide="folder-open"></i><span>${escapeHtml(crumb.name)}</span>`;
+    else btn.innerHTML = `<span>${escapeHtml(crumb.name)}</span>`;
+    btn.addEventListener('click', () => navigateToCrumb(i));
+    el.appendChild(btn);
+  });
+  if (window.lucide) lucide.createIcons({ nodes: [el] });
+}
+
+async function loadCurrentFolder(force = false) {
+  const current = state.stack[state.stack.length - 1];
+  const grid = $('#fileGrid');
+  const status = $('#overlayStatus');
+  grid.innerHTML = '';
+  status.classList.remove('hidden');
+  status.innerHTML = `<div class="spinner"></div><span class="status-title">Loading…</span>`;
+
+  if (force) state.cache.delete(current.id);
+
+  try {
+    const folderData = await listFolder(current.id);
+    state.currentFolderData = folderData;
+    state.currentEntries = folderData.entries; // Grows as additional API pages are fetched
+    status.classList.add('hidden');
+    if (!folderData.entries.length && !folderData.nextPageToken) {
+      status.classList.remove('hidden');
+      status.innerHTML = `<i data-lucide="inbox"></i><span class="status-title">This folder is empty</span>`;
+      if (window.lucide) lucide.createIcons({ nodes: [status] });
+      return;
+    }
+    renderFileGrid(folderData.entries, grid, {
+      navigable: true,
+      onLoadMore: () => loadNextFolderPage(current.id, folderData)
+    });
+  } catch (err) {
+    status.classList.remove('hidden');
+    status.innerHTML = `<i data-lucide="alert-triangle"></i><span class="status-title">Couldn't load this folder</span><span style="font-size:.82rem;color:var(--text-faint)">${escapeHtml(err.message)}</span>`;
+    if (window.lucide) lucide.createIcons({ nodes: [status] });
+  }
+}
+
+/* ---------------- SEARCH FUNCTIONALITY ---------------- */
+function initSearch() {
+  const searchInput = $('#overlaySearch');
+  const clearBtn = $('#clearSearch');
+
+  searchInput.addEventListener('input', (e) => {
+    const value = e.target.value.trim().toLowerCase();
+    const grid = $('#fileGrid');
+    const status = $('#overlayStatus');
+
+    if (value.length > 0) {
+      clearBtn.style.display = 'flex';
+    } else {
+      clearBtn.style.display = 'none';
+    }
+
+    // Filter local entries instantly
+    const filtered = state.currentEntries.filter(entry => 
+      entry.name.toLowerCase().includes(value)
+    );
+
+    if (filtered.length === 0) {
+      grid.innerHTML = '';
+      status.classList.remove('hidden');
+      status.innerHTML = `<i data-lucide="search-code"></i><span class="status-title">No matching results found</span><span style="font-size:.85rem;color:var(--text-faint)">Try looking for something else.</span>`;
+      if (window.lucide) lucide.createIcons({ nodes: [status] });
+    } else {
+      status.classList.add('hidden');
+      renderFileGrid(filtered, grid, { navigable: true });
+    }
+  });
+
+  clearBtn.addEventListener('click', resetSearchInput);
+}
+
+function resetSearchInput() {
+  const searchInput = $('#overlaySearch');
+  const clearBtn = $('#clearSearch');
+  if(searchInput) {
+    searchInput.value = '';
+    clearBtn.style.display = 'none';
+    const status = $('#overlayStatus');
+    const grid = $('#fileGrid');
+    if (status && state.currentEntries.length > 0) {
+      status.classList.add('hidden');
+      renderFileGrid(state.currentEntries, grid, {
+        navigable: true,
+        onLoadMore: state.currentFolderData
+          ? () => loadNextFolderPage(state.stack[state.stack.length - 1].id, state.currentFolderData)
+          : null
+      });
+    }
+  }
+}
+
+/* ---------------- RENDER FILE GRID (shared by browser + favorites) ---------------- */
+let gridLoadObserver = null;
+let gridScrollHandler = null;
+function renderFileGrid(entries, container, { navigable = false, onLoadMore = null } = {}) {
+  if (gridLoadObserver) {
+    gridLoadObserver.disconnect();
+    gridLoadObserver = null;
+  }
+  if (gridScrollHandler) {
+    const oldRoot = container.closest('.overlay');
+    if (oldRoot) oldRoot.removeEventListener('scroll', gridScrollHandler);
+    window.removeEventListener('scroll', gridScrollHandler);
+    gridScrollHandler = null;
+  }
+  container.innerHTML = '';
+  const previewables = entries.filter(e => e.type !== 'folder');
+  const BATCH_SIZE = ('IntersectionObserver' in window) ? (window.matchMedia('(max-width: 600px)').matches ? 12 : 18) : entries.length;
+  let cursor = 0;
+  let loading = false;
+  let sentinel = null;
+
+  const appendCard = (entry, i) => {
+    const card = document.createElement('div');
+    card.className = `file-card type-${entry.type}`;
+    card.style.animationDelay = `${Math.min(i * 30, 400)}ms`;
+    const thumbInner = entry.type !== 'font' && entry.thumbnailLink
+      ? `<img src="${entry.thumbnailLink.replace(/=s\d+$/, '=s400')}" alt="" loading="lazy" onload="this.parentElement.querySelector('.type-icon').style.display='none'" onerror="this.remove()">`
+      : '';
+    const folderIcon = state.bundleKey === 'editing' ? 'scissors'
+      : state.bundleKey === 'graphic' ? 'palette' : 'folder-open';
+    const showPlay = entry.type !== 'folder';
+    card.innerHTML = `
+      <div class="file-thumb ${entry.type === 'font' ? 'font-thumb' : ''} ${entry.type === 'folder' ? 'folder-thumb' : ''}" data-role="thumb">
+        ${thumbInner}
+        ${entry.type === 'font' ? `<div class="font-thumb-text">${escapeHtml(fontDisplayName(entry.name))}</div>` : ''}
+        <i data-lucide="${entry.type === 'folder' ? folderIcon : ICONS[entry.type]}" class="type-icon"></i>
+        ${showPlay ? `<div class="play-hint"><i data-lucide="${entry.type === 'folder' ? 'folder-open' : 'eye'}"></i></div>` : ''}
+        ${entry.isShortcut ? `<span class="shortcut-badge"><i data-lucide="corner-up-right"></i>Shortcut</span>` : ''}
+      </div>
+      <div class="file-info">
+        <div class="file-name" title="${escapeHtml(entry.name)}">${escapeHtml(entry.name)}</div>
+        <div class="file-meta">${entry.type === 'folder' ? 'Folder' : (entry.type + (entry.size ? ' · ' + formatSize(entry.size) : ''))}</div>
+      </div>
+      <div class="file-actions">
+        ${entry.type !== 'folder' ? `
+          <button class="icon-btn fav-btn ${isFavorited(entry.id) ? 'is-fav' : ''}" data-id="${entry.id}" title="Favorite"><i data-lucide="star"></i></button>
+          <button class="icon-btn preview-btn" title="Preview"><i data-lucide="eye"></i></button>
+          <button class="icon-btn download-btn" title="Download"><i data-lucide="download"></i></button>
+          <button class="icon-btn drive-btn" title="Open in Drive"><i data-lucide="external-link"></i></button>
+        ` : `
+          <button class="icon-btn fav-btn ${isFavorited(entry.id) ? 'is-fav' : ''}" data-id="${entry.id}" title="Favorite folder"><i data-lucide="star"></i></button>
+          <button class="icon-btn open-folder-btn" title="Open folder"><i data-lucide="arrow-right"></i></button>
+          <button class="icon-btn drive-btn" title="Open in Drive"><i data-lucide="external-link"></i></button>
+        `}
+      </div>`;
+
+    const thumb = card.querySelector('[data-role="thumb"]');
+    thumb.addEventListener('click', () => {
+      if (entry.type === 'folder') {
+        if (navigable) navigateInto(entry); else openFavoriteFolder(entry);
+      } else openPreview(entry, previewables);
+    });
+    const openFolderBtn = card.querySelector('.open-folder-btn');
+    if (openFolderBtn) openFolderBtn.addEventListener('click', () => {
+      if (navigable) navigateInto(entry); else openFavoriteFolder(entry);
+    });
+    const previewBtn = card.querySelector('.preview-btn');
+    if (previewBtn) previewBtn.addEventListener('click', () => openPreview(entry, previewables));
+    const downloadBtn = card.querySelector('.download-btn');
+    if (downloadBtn) downloadBtn.addEventListener('click', e => { e.stopPropagation(); downloadFile(entry, e); });
+    const driveBtn = card.querySelector('.drive-btn');
+    if (driveBtn) driveBtn.addEventListener('click', e => { e.stopPropagation(); window.open(driveViewUrl(entry), '_blank', 'noopener'); });
+    const favBtn = card.querySelector('.fav-btn');
+    if (favBtn) favBtn.addEventListener('click', e => { e.stopPropagation(); toggleFavorite(entry); });
+    if (entry.type === 'font') observeFontCard(card, entry);
+    container.insertBefore(card, sentinel);
+  };
+
+  const loadNextBatch = async () => {
+    if (loading) return;
+    loading = true;
+    try {
+      // When the current API page is exhausted, fetch the next page only now,
+      // as the visitor reaches the bottom of the currently rendered files.
+      if (cursor >= entries.length && onLoadMore) {
+        sentinel.textContent = 'Loading more files…';
+        const added = await onLoadMore();
+        if (!added || cursor >= entries.length) {
+          if (gridLoadObserver) gridLoadObserver.disconnect();
+          sentinel?.remove();
+          return;
+        }
+      }
+      if (cursor >= entries.length) {
+        if (gridLoadObserver) gridLoadObserver.disconnect();
+        sentinel?.remove();
+        return;
+      }
+      const batch = entries.slice(cursor, cursor + BATCH_SIZE);
+      cursor += batch.length;
+      await hydrateShortcutThumbnails(batch);
+      batch.forEach((entry, offset) => appendCard(entry, cursor - batch.length + offset));
+      if (window.lucide) lucide.createIcons({ nodes: [container] });
+      if (cursor < entries.length) {
+        sentinel.textContent = onLoadMore ? 'Scroll to load more files…' : 'Scroll to load more…';
+      } else if (onLoadMore) {
+        sentinel.textContent = 'Scroll for more files…';
+      } else {
+        if (gridLoadObserver) gridLoadObserver.disconnect();
+        sentinel?.remove();
+      }
+    } catch (err) {
+      sentinel.textContent = 'Could not load more — click to retry';
+      sentinel.style.cursor = 'pointer';
+      sentinel.onclick = () => { sentinel.onclick = null; loadNextBatch(); };
+    } finally {
+      loading = false;
+    }
+  };
+
+  if ((entries.length <= BATCH_SIZE && !onLoadMore) || !('IntersectionObserver' in window)) {
+    // Small static lists remain simple; paginated folders keep a sentinel.
+    if (entries.length <= BATCH_SIZE && !onLoadMore) {
+      loadNextBatch();
+      return;
+    }
+  }
+  sentinel = document.createElement('div');
+  sentinel.className = 'grid-load-sentinel';
+  sentinel.style.cssText = 'grid-column:1/-1;min-height:24px;display:flex;justify-content:center;align-items:center;color:var(--text-faint);font-size:.8rem';
+  sentinel.textContent = 'Scroll to load more…';
+  container.appendChild(sentinel);
+  const scrollRoot = container.closest('.overlay');
+  const checkNearBottom = () => {
+    if (!sentinel || !sentinel.isConnected || loading) return;
+    const sentinelRect = sentinel.getBoundingClientRect();
+    const rootBottom = scrollRoot
+      ? scrollRoot.getBoundingClientRect().bottom
+      : window.innerHeight;
+    if (sentinelRect.top <= rootBottom + 500) loadNextBatch();
+  };
+
+  // Use both IntersectionObserver and the actual overlay scroll event.
+  // The scroll listener is a fallback for mobile browsers where IO can miss
+  // intersections inside transformed/fixed overlay containers.
+  gridScrollHandler = checkNearBottom;
+  if (scrollRoot) scrollRoot.addEventListener('scroll', gridScrollHandler, { passive: true });
+  else window.addEventListener('scroll', gridScrollHandler, { passive: true });
+
+  if ('IntersectionObserver' in window) {
+    gridLoadObserver = new IntersectionObserver((items) => {
+      if (items.some(item => item.isIntersecting)) loadNextBatch();
+    }, { root: scrollRoot || null, rootMargin: '500px 0px', threshold: 0 });
+    gridLoadObserver.observe(sentinel);
+  }
+
+  // Initial batch, then immediately fill short viewports until the sentinel
+  // moves below the prefetch threshold.
+  loadNextBatch();
+  requestAnimationFrame(checkNearBottom);
+}
+
+/* ---------------- FONT HELPERS (shared by cards + popup) ---------------- */
+const fontLoadCache = new Map(); // entry.id -> Promise<family>
+function fontFamilyFor(entry) { return 'preview_' + entry.id.replace(/[^a-zA-Z0-9]/g, ''); }
+function fontDisplayName(name) { return name.replace(/\.[^.]+$/, ''); }
+function loadFontEntry(entry) {
+  if (fontLoadCache.has(entry.id)) return fontLoadCache.get(entry.id);
+  const fam = fontFamilyFor(entry);
+  const p = new FontFace(fam, `url(${mediaUrl(entry.id)})`).load().then(loaded => {
+    document.fonts.add(loaded);
+    return fam;
+  });
+  p.catch(() => fontLoadCache.delete(entry.id));
+  fontLoadCache.set(entry.id, p);
+  return p;
+}
+let fontCardObserver = null;
+function observeFontCard(card, entry) {
+  const thumb = card.querySelector('[data-role="thumb"]');
+  const textEl = card.querySelector('.font-thumb-text');
+  const apply = () => {
+    loadFontEntry(entry).then(fam => {
+      textEl.style.fontFamily = `'${fam}', sans-serif`;
+      thumb.classList.add('font-ready');
+    }).catch(() => { /* keep the default icon if font can't be loaded */ });
+  };
+  if (!('IntersectionObserver' in window)) { apply(); return; }
+  if (!fontCardObserver) {
+    fontCardObserver = new IntersectionObserver((items) => {
+      items.forEach(it => {
+        if (it.isIntersecting) {
+          fontCardObserver.unobserve(it.target);
+          it.target._loadFont && it.target._loadFont();
+        }
+      });
+    }, { rootMargin: '200px' });
+  }
+  card._loadFont = apply;
+  fontCardObserver.observe(card);
+}
+
+function openFavoriteFolder(entry) {
+  // Navigate into a favorited folder inside the browser overlay
+  closeFavorites();
+  state.bundleKey = entry.bundleKey || state.bundleKey;
+  state.stack = [{ id: entry.id, name: entry.name }];
+  $('#browserOverlay').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  resetSearchInput();
+  renderBreadcrumbs();
+  loadCurrentFolder();
+}
+
+/* ---------------- FAVORITES OVERLAY ---------------- */
+function openFavorites() {
+  $('#favoritesOverlay').classList.add('open');
+  $('#favoritesOverlay').setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  renderFavorites();
+}
+function closeFavorites() {
+  $('#favoritesOverlay').classList.remove('open');
+  $('#favoritesOverlay').setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+function renderFavorites() {
+  const grid = $('#favoritesGrid');
+  if (!state.favorites.length) {
+    grid.innerHTML = `<div class="overlay-status" style="grid-column:1/-1">
+      <i data-lucide="star-off"></i>
+      <span class="status-title">No favorites yet</span>
+      <span style="font-size:.85rem;color:var(--text-faint)">Tap the star on any file to save it here — it stays saved even after reload.</span>
+    </div>`;
+    if (window.lucide) lucide.createIcons({ nodes: [grid] });
+    return;
+  }
+  renderFileGrid(state.favorites, grid, { navigable: false });
+}
+
+/* ---------------- CUSTOM MEDIA PREVIEW ---------------- */
+function cleanupPreviewResources() {
+  const body = $('#modalBody');
+  // Stop media playback and detach every network-backed preview before replacing DOM.
+  $$('video, audio', body).forEach(media => {
+    try { media.pause(); } catch (_) {}
+    media.removeAttribute('src');
+    media.querySelectorAll('source').forEach(source => source.removeAttribute('src'));
+    try { media.load(); } catch (_) {}
+  });
+  // Images and PDF iframes can also keep requests/decoded data alive on mobile Chrome.
+  $$('img', body).forEach(img => {
+    img.removeAttribute('src');
+    img.removeAttribute('srcset');
+  });
+  $$('iframe', body).forEach(frame => {
+    try { frame.src = 'about:blank'; } catch (_) {}
+    frame.removeAttribute('src');
+  });
+  // Release Blob URLs generated by PSD/PLP previewers.
+  state.previewObjectUrls.forEach(url => URL.revokeObjectURL(url));
+  state.previewObjectUrls.clear();
+  state.previewObjectUrl = null;
+  state.previewSessionId++;
+}
+
+function loadCustomMediaPreview(entry, wrap) {
+  const rawUrl = mediaUrl(entry.id);
+  const name = escapeHtml(entry.name);
+  const sessionId = state.previewSessionId;
+
+  const showRetry = (message) => {
+    if (!wrap.isConnected || sessionId !== state.previewSessionId) return;
+    wrap.innerHTML = `<div class="fp-note">${message}<div style="margin-top:12px"><button type="button" class="btn btn-primary btn-sm" data-preview-retry>Retry preview</button></div></div>`;
+    wrap.querySelector('[data-preview-retry]')?.addEventListener('click', () => {
+      if (sessionId === state.previewSessionId) loadCustomMediaPreview(entry, wrap);
+    }, { once: true });
+  };
+
+  if (entry.type === 'image') {
+    wrap.innerHTML = `<img class="custom-preview-image" src="${rawUrl}" alt="${name}" style="max-width:100%;max-height:100%;object-fit:contain;display:block;margin:auto" loading="eager" decoding="async">`;
+    const img = wrap.querySelector('img');
+    img.addEventListener('error', () => {
+      showRetry('Image load nahi ho payi. Network ya Google Drive API request fail ho sakti hai.');
+    }, { once: true });
+  } else if (entry.type === 'video') {
+    // Keep only the active video attached; metadata preload is less expensive than auto.
+    wrap.innerHTML = `<video controls playsinline webkit-playsinline preload="metadata" controlslist="nodownload" style="width:100%;height:100%;max-height:75vh;object-fit:contain;background:#08061A"></video>`;
+    const video = wrap.querySelector('video');
+    video.src = rawUrl;
+    video.addEventListener('error', () => {
+      const code = video.error?.code;
+      const detail = code ? ` (media error ${code})` : '';
+      showRetry(`Video load nahi ho payi${detail}. Internet check karke retry karein.`);
+    }, { once: true });
+    // Force Chrome to initialize the new source after the old one has been detached.
+    try { video.load(); } catch (_) {}
+  } else if (entry.type === 'audio') {
+    wrap.innerHTML = `<div class="custom-audio-preview" style="display:flex;align-items:center;justify-content:center;min-height:220px;padding:24px"><audio controls preload="metadata" style="width:min(100%,560px)"></audio></div>`;
+    const audio = wrap.querySelector('audio');
+    audio.src = rawUrl;
+    audio.addEventListener('error', () => {
+      showRetry('Audio load nahi ho payi. Network ya Google Drive API request fail ho sakti hai.');
+    }, { once: true });
+    try { audio.load(); } catch (_) {}
+  } else if (entry.type === 'pdf') {
+    wrap.innerHTML = `<iframe src="${rawUrl}" title="${name}" style="width:100%;height:100%;min-height:65vh;border:0;background:#fff" loading="lazy"></iframe>`;
+  } else {
+    wrap.innerHTML = `<div class="unsupported-preview"><i data-lucide="alert-circle"></i><span>Is file type ka preview available nahi hai.</span></div>`;
+  }
+}
+/* ---------------- PREVIEW MODAL ---------------- */
+function openPreview(entry, list, direction) {
+  if (Array.isArray(list)) state.previewList = list;
+  let idx = state.previewList.findIndex(e => e.id === entry.id);
+  if (idx === -1) { state.previewList = [entry]; idx = 0; }
+  state.previewIndex = idx;
+
+  const modal = $('#previewModal');
+  const body = $('#modalBody');
+  // Stop old media, revoke extracted-image Blob URLs and invalidate old async previews.
+  cleanupPreviewResources();
+  updatePreviewNav();
+  body.classList.remove('slide-next', 'slide-prev');
+  if (direction) { void body.offsetWidth; body.classList.add(direction === 'next' ? 'slide-next' : 'slide-prev'); }
+  $('#modalName').textContent = entry.name;
+  $('#modalFav').dataset.id = entry.id;
+  $('#modalFav').classList.toggle('is-fav', isFavorited(entry.id));
+  body.innerHTML = '';
+
+  const url = mediaUrl(entry.id);
+  // Use Drive's own preview viewer for common formats. The API alt=media
+  // endpoint can reject public files in browser contexts even when listing works.
+  const drivePreviewUrl = `https://drive.google.com/file/d/${encodeURIComponent(entry.id)}/preview`;
+
+  switch (entry.type) {
+    case 'image':
+    case 'video':
+    case 'audio':
+    case 'pdf':
+      body.innerHTML = `<div class="fp-wrap"><div class="fp-status"><div class="fp-spinner"></div><span>Loading preview…</span></div></div>`;
+      loadCustomMediaPreview(entry, body.querySelector('.fp-wrap'));
+      break;
+    case 'psd':
+      body.innerHTML = `<div class="fp-wrap"><div class="fp-status"><div class="fp-spinner"></div><span>Loading PSD Preview…</span></div></div>`;
+      loadPsdPreview(entry, body.querySelector('.fp-wrap'));
+      break;
+    case 'plp':
+      body.innerHTML = `<div class="fp-wrap"><div class="fp-status"><div class="fp-spinner"></div><span>Loading PLP Preview…</span></div></div>`;
+      loadPlpPreview(entry, body.querySelector('.fp-wrap'));
+      break;
+    case 'font': {
+      const fam = fontFamilyFor(entry);
+      body.innerHTML = `
+        <div class="font-preview">
+          <div class="sample-lg" style="font-family:'${fam}', sans-serif;">Herlabol Visuals</div>
+          <div class="sample-sm" style="font-family:'${fam}', sans-serif;">The quick brown fox jumps over the lazy dog — 0123456789</div>
+        </div>`;
+      loadFontEntry(entry).catch(() => {
+        if (state.previewList[state.previewIndex] === entry) toast('Font preview not supported for this file', { error: true });
+      });
+      break;
+    }
+    default:
+      body.innerHTML = `
+        <div class="unsupported-preview">
+          <i data-lucide="file"></i>
+          <span>Live preview isn't available for this file type.</span>
+          <button class="btn btn-primary btn-sm" id="inlineDownload"><i data-lucide="download"></i><span>Download instead</span></button>
+        </div>`;
+      body.querySelector('#inlineDownload')?.addEventListener('click', e => downloadFile(entry, e));
+  }
+
+  if (window.lucide) lucide.createIcons({ nodes: [body] });
+
+  $('#modalDownload').onclick = e => downloadFile(entry, e);
+  $('#modalFav').onclick = () => toggleFavorite(entry);
+
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+}
+function updatePreviewNav() {
+  const n = state.previewList.length, i = state.previewIndex;
+  $('#modalPrev').disabled = i <= 0;
+  $('#modalNext').disabled = i >= n - 1;
+  const c = $('#modalCount');
+  c.hidden = n < 2;
+  c.textContent = `${i + 1} / ${n}`;
+}
+function stepPreview(dir) {
+  const i = state.previewIndex + dir;
+  if (i < 0 || i >= state.previewList.length) return;
+  openPreview(state.previewList[i], undefined, dir > 0 ? 'next' : 'prev');
+}
+function initPreviewSwipe() {
+  const panel = $('#previewModal .modal-panel');
+  let sx = 0, sy = 0, tracking = false;
+  panel.addEventListener('touchstart', (e) => {
+    // don't hijack seek bars / audio / video controls
+    tracking = e.touches.length === 1 && !e.target.closest('video, audio, input, canvas');
+    if (tracking) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }
+  }, { passive: true });
+  panel.addEventListener('touchend', (e) => {
+    if (!tracking) return;
+    tracking = false;
+    const t = e.changedTouches[0];
+    const dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) stepPreview(dx < 0 ? 1 : -1);
+  }, { passive: true });
+  panel.addEventListener('touchcancel', () => { tracking = false; }, { passive: true });
+  $('#modalPrev').addEventListener('click', () => stepPreview(-1));
+  $('#modalNext').addEventListener('click', () => stepPreview(1));
+}
+function closePreview() {
+  const modal = $('#previewModal');
+  cleanupPreviewResources();
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  // Remove iframe/image/canvas references as well, allowing browser memory to be reclaimed.
+  $('#modalBody').innerHTML = '';
+}
+
+/* ---------------- LAZY LIBRARY LOADER (only fetched when a PSD/PLP needs preview) ---------------- */
+const _libCache = new Map();
+function loadScriptOnce(src) {
+  return new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = src;
+    s.async = true;
+    s.onload = () => resolve();
+    s.onerror = () => { s.remove(); reject(new Error('Library load nahi ho payi')); };
+    document.head.appendChild(s);
+  });
+}
+function loadLib(src, fallbackSrc) {
+  if (_libCache.has(src)) return _libCache.get(src);
+  const p = (async () => {
+    try { await loadScriptOnce(src); }
+    catch (primaryError) {
+      if (!fallbackSrc) throw primaryError;
+      await loadScriptOnce(fallbackSrc);
+    }
+  })();
+  _libCache.set(src, p);
+  p.catch(() => _libCache.delete(src)); // allow a later retry after both CDNs fail
+  return p;
+}
+
+/* ---------------- PSD PREVIEW (ported from PSD Previewer) ---------------- */
+async function loadPsdPreview(entry, wrap) {
+  const colorModeNames = { 0: 'Bitmap', 1: 'Grayscale', 2: 'Indexed', 3: 'RGB', 4: 'CMYK', 7: 'Multichannel', 8: 'Duotone', 9: 'Lab' };
+  try {
+    await loadLib('https://unpkg.com/ag-psd/dist/bundle.js', 'https://cdn.jsdelivr.net/npm/ag-psd/dist/bundle.js');
+    const res = await fetchWithRetry(mediaUrl(entry.id));
+    if (!res.ok) throw new Error('Drive se file fetch nahi ho payi');
+    const buf = await res.arrayBuffer();
+    const psd = agPsd.readPsd(buf);
+
+    const flat = [];
+    (function flatten(children, depth) {
+      (children || []).forEach(layer => {
+        flat.push({ ...layer, depth });
+        if (layer.children && layer.children.length) flatten(layer.children, depth + 1);
+      });
+    })(psd.children, 0);
+
+    let html = '';
+    if (psd.canvas) html += `<div class="fp-canvas-holder"><canvas id="fpCanvas"></canvas></div>`;
+
+    html += `<div class="fp-info"><div class="fp-info-grid">${[
+      ['Width', psd.width + ' px'],
+      ['Height', psd.height + ' px'],
+      ['Color Mode', colorModeNames[psd.colorMode] || ('Mode ' + psd.colorMode)],
+      ['Layers', flat.length],
+    ].map(([k, v]) => `<div class="fp-info-item">${k}<b>${escapeHtml(String(v))}</b></div>`).join('')}</div></div>`;
+
+    if (!psd.canvas && !flat.length) {
+      html += `<div class="fp-note">Is PSD mein composite ya layer image data nahi mili — file corrupt ho sakti hai ya kisi unsupported color mode mein hai.</div>`;
+    }
+
+    if (flat.length) {
+      html += `<div class="fp-layers"><div class="fp-layers-title">Layers <span class="tag">${flat.length}</span></div><div class="fp-layerlist">${
+        flat.map((l, i) => {
+          const thumb = l.canvas ? `<img src="${l.canvas.toDataURL()}">` : '';
+          const hiddenTag = l.hidden ? ' (hidden)' : '';
+          return `<div class="fp-layerrow" data-idx="${i}" style="margin-left:${Math.min(l.depth, 3) * 16}px">
+            <div class="fp-thumb">${thumb}</div>
+            <div class="fp-meta"><div class="fp-name">${escapeHtml(l.name || 'Unnamed')}${hiddenTag}</div></div>
+          </div>`;
+        }).join('')
+      }</div></div>`;
+    }
+
+    wrap.innerHTML = html;
+
+    if (psd.canvas) {
+      const canvas = wrap.querySelector('#fpCanvas');
+      canvas.width = psd.canvas.width;
+      canvas.height = psd.canvas.height;
+      canvas.getContext('2d').drawImage(psd.canvas, 0, 0);
+    }
+
+    if (flat.length) {
+      wrap.querySelectorAll('.fp-layerrow').forEach((el, i) => {
+        el.addEventListener('click', () => {
+          wrap.querySelectorAll('.fp-layerrow').forEach(c => c.classList.remove('sel'));
+          el.classList.add('sel');
+          const layer = flat[i];
+          if (!layer.canvas) return;
+          let holder = wrap.querySelector('.fp-canvas-holder');
+          if (!holder) {
+            holder = document.createElement('div');
+            holder.className = 'fp-canvas-holder';
+            holder.innerHTML = '<canvas id="fpCanvas"></canvas>';
+            wrap.insertBefore(holder, wrap.firstChild);
+          }
+          const canvas = holder.querySelector('#fpCanvas');
+          canvas.width = layer.canvas.width;
+          canvas.height = layer.canvas.height;
+          const ctx = canvas.getContext('2d');
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(layer.canvas, 0, 0);
+        });
+      });
+    }
+  } catch (err) {
+    wrap.innerHTML = `<div class="fp-note">PSD preview nahi ban paaya: ${escapeHtml(err.message)}</div>`;
+  }
+}
+
+/* ---------------- PLP PREVIEW (ported from PLP Previewer) ---------------- */
+function _fpSniffType(u8) {
+  if (u8.length >= 8 && u8[0] === 0x89 && u8[1] === 0x50 && u8[2] === 0x4E && u8[3] === 0x47) return { category: 'image', mime: 'image/png' };
+  if (u8.length >= 3 && u8[0] === 0xFF && u8[1] === 0xD8 && u8[2] === 0xFF) return { category: 'image', mime: 'image/jpeg' };
+  if (u8.length >= 12 && u8[0] === 0x52 && u8[1] === 0x49 && u8[2] === 0x46 && u8[3] === 0x46 && u8[8] === 0x57 && u8[9] === 0x45 && u8[10] === 0x42 && u8[11] === 0x50) return { category: 'image', mime: 'image/webp' };
+  if (u8.length >= 6 && u8[0] === 0x47 && u8[1] === 0x49 && u8[2] === 0x46) return { category: 'image', mime: 'image/gif' };
+  if (u8.length >= 2 && u8[0] === 0x42 && u8[1] === 0x4D) return { category: 'image', mime: 'image/bmp' };
+  let looksText = true;
+  const sampleLen = Math.min(u8.length, 200);
+  for (let i = 0; i < sampleLen; i++) {
+    const b = u8[i];
+    if (b !== 9 && b !== 10 && b !== 13 && (b < 32 || b > 126)) { looksText = false; break; }
+  }
+  if (looksText) {
+    let i = 0;
+    while (i < u8.length && (u8[i] === 32 || u8[i] === 9 || u8[i] === 10 || u8[i] === 13)) i++;
+    if (u8[i] === 0x7B || u8[i] === 0x5B) return { category: 'text' };
+  }
+  return { category: 'unknown' };
+}
+function _fpHasLayerLikeShape(obj) {
+  if (!obj || typeof obj !== 'object') return false;
+  const s = JSON.stringify(obj).toLowerCase();
+  return s.includes('layer') || s.includes('"x"') || s.includes('"width"') || s.includes('canvas');
+}
+function _fpExtractLayers(manifest) {
+  if (!manifest) return null;
+  const candidates = [manifest.layers, manifest.elements, manifest.objects, manifest.children, manifest.data && manifest.data.layers];
+  for (const c of candidates) if (Array.isArray(c) && c.length) return c;
+  return null;
+}
+function _fpNum(v) { const n = parseFloat(v); return isNaN(n) ? 0 : n; }
+function _fpDrawImageOnCanvas(ctx, url, x, y, w, h) {
+  return new Promise(resolve => {
+    const img = new Image();
+    img.onload = () => { ctx.drawImage(img, x, y, w || img.width, h || img.height); resolve(); };
+    img.onerror = resolve;
+    img.src = url;
+  });
+}
+
+async function loadPlpPreview(entry, wrap) {
+  try {
+    await loadLib('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js', 'https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js');
+    const res = await fetchWithRetry(mediaUrl(entry.id));
+    if (!res.ok) throw new Error('Drive se file fetch nahi ho payi');
+    const buf = await res.arrayBuffer();
+    const headBytes = new Uint8Array(buf.slice(0, 4));
+    const isZip = headBytes[0] === 0x50 && headBytes[1] === 0x4B;
+
+    if (!isZip) {
+      wrap.innerHTML = `<div class="fp-note">Ye file ZIP-based structure mein nahi hai, isliye visual preview generate nahi ho pa raha.</div>`;
+      return;
+    }
+
+    const zip = await JSZip.loadAsync(buf);
+    const entries = Object.keys(zip.files);
+    const fileEntries = entries.filter(n => !zip.files[n].dir);
+    const images = {};
+    const imgEntries = [];
+    const jsonCandidates = [];
+
+    for (const name of fileEntries) {
+      const u8 = await zip.files[name].async('uint8array');
+      const kind = _fpSniffType(u8);
+      if (kind && kind.category === 'image') {
+        const blob = new Blob([u8], { type: kind.mime });
+        images[name] = URL.createObjectURL(blob);
+        state.previewObjectUrls.add(images[name]);
+        imgEntries.push(name);
+      } else if (kind && kind.category === 'text') {
+        try {
+          const txt = new TextDecoder('utf-8').decode(u8);
+          jsonCandidates.push({ name, parsed: JSON.parse(txt) });
+        } catch (e) { /* not valid json, skip */ }
+      }
+    }
+
+    let manifest = null;
+    for (const c of jsonCandidates) {
+      if (_fpHasLayerLikeShape(c.parsed)) { manifest = c.parsed; break; }
+      if (!manifest) manifest = c.parsed;
+    }
+
+    let html = `<div class="fp-canvas-holder"><canvas id="fpCanvas"></canvas></div>`;
+    html += `<div class="fp-info"><div class="fp-info-grid">${[
+      ['Files (ZIP)', fileEntries.length],
+      ['Images mile', imgEntries.length],
+    ].map(([k, v]) => `<div class="fp-info-item">${k}<b>${escapeHtml(String(v))}</b></div>`).join('')}</div></div>`;
+
+    if (imgEntries.length) {
+      html += `<div class="fp-assets"><div class="fp-assets-title">Extracted Images <span class="tag">${imgEntries.length}</span></div><div class="fp-assetgrid">${
+        imgEntries.map((n, i) => `<div class="fp-asset" data-idx="${i}"><img src="${images[n]}" alt=""></div>`).join('')
+      }</div></div>`;
+    }
+
+    wrap.innerHTML = html;
+
+    const canvas = wrap.querySelector('#fpCanvas');
+    const ctx = canvas.getContext('2d');
+    const layers = _fpExtractLayers(manifest);
+    let rendered = false;
+
+    if (layers && layers.length && imgEntries.length) {
+      let maxW = 0, maxH = 0;
+      layers.forEach(l => {
+        const x = _fpNum(l.x) || 0, y = _fpNum(l.y) || 0, w = _fpNum(l.width) || _fpNum(l.w) || 0, h = _fpNum(l.height) || _fpNum(l.h) || 0;
+        maxW = Math.max(maxW, x + w);
+        maxH = Math.max(maxH, y + h);
+      });
+      canvas.width = maxW || 800;
+      canvas.height = maxH || 1000;
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      for (const layer of layers) {
+        const x = _fpNum(layer.x) || 0, y = _fpNum(layer.y) || 0;
+        const w = _fpNum(layer.width) || _fpNum(layer.w) || 100;
+        const h = _fpNum(layer.height) || _fpNum(layer.h) || 100;
+        const src = layer.image || layer.src || layer.asset || layer.file;
+        const matchKey = src ? Object.keys(images).find(k => k.endsWith(src) || src.endsWith(k)) : null;
+        if (matchKey) {
+          await _fpDrawImageOnCanvas(ctx, images[matchKey], x, y, w, h);
+        } else if (layer.text) {
+          ctx.fillStyle = layer.color || '#111';
+          ctx.font = (_fpNum(layer.fontSize) || 32) + 'px sans-serif';
+          ctx.fillText(String(layer.text), x, y + (_fpNum(layer.fontSize) || 32));
+        }
+      }
+      rendered = true;
+    } else if (imgEntries.length) {
+      const img = new Image();
+      await new Promise(res => { img.onload = res; img.onerror = res; img.src = images[imgEntries[0]]; });
+      canvas.width = img.naturalWidth || 800;
+      canvas.height = img.naturalHeight || 1000;
+      ctx.drawImage(img, 0, 0);
+      rendered = true;
+    }
+
+    if (!rendered) {
+      wrap.querySelector('.fp-canvas-holder')?.remove();
+      wrap.insertAdjacentHTML('afterbegin', `<div class="fp-note">ZIP mein koi standard image nahi mili, isliye visual preview nahi ban paya.</div>`);
+    }
+
+    if (imgEntries.length) {
+      wrap.querySelectorAll('.fp-asset').forEach((el, i) => {
+        el.addEventListener('click', async () => {
+          wrap.querySelectorAll('.fp-asset').forEach(c => c.classList.remove('sel'));
+          el.classList.add('sel');
+          let holder = wrap.querySelector('.fp-canvas-holder');
+          if (!holder) {
+            holder = document.createElement('div');
+            holder.className = 'fp-canvas-holder';
+            holder.innerHTML = '<canvas id="fpCanvas"></canvas>';
+            wrap.insertBefore(holder, wrap.firstChild);
+          }
+          const c2 = holder.querySelector('#fpCanvas');
+          const ctx2 = c2.getContext('2d');
+          const img = new Image();
+          await new Promise(res => { img.onload = res; img.onerror = res; img.src = images[imgEntries[i]]; });
+          c2.width = img.naturalWidth || 800;
+          c2.height = img.naturalHeight || 1000;
+          ctx2.clearRect(0, 0, c2.width, c2.height);
+          ctx2.drawImage(img, 0, 0);
+        });
+      });
+    }
+  } catch (err) {
+    wrap.innerHTML = `<div class="fp-note">PLP preview nahi ban paaya: ${escapeHtml(err.message)}</div>`;
+  }
+}
+
+/* ---------------- DOWNLOAD (direct download, same behavior as Herlabol MC) ---------------- */
+function downloadFile(entry, clickEvent) {
+  if (clickEvent) clickEvent.stopPropagation();
+  const a = document.createElement('a');
+  a.href = `https://drive.usercontent.google.com/download?id=${encodeURIComponent(entry.id)}&export=download&confirm=t`;
+  a.download = entry.name || 'download';
+  a.rel = 'noopener';
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  toast('Download started', { icon: 'download' });
+}
+
+/* ---------------- SCROLL REVEAL ---------------- */
+function initReveal() {
+  const targets = $$('[data-reveal]');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('in-view');
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  targets.forEach(t => io.observe(t));
+}
+
+/* ---------------- NAV / MOBILE MENU ---------------- */
+function initNav() {
+  const hamburger = $('#hamburger');
+  const mobileMenu = $('#mobileMenu');
+  hamburger.addEventListener('click', () => {
+    const open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', String(open));
+  });
+  $$('#mobileMenu a').forEach(a => a.addEventListener('click', () => {
+    mobileMenu.classList.remove('open');
+    hamburger.classList.remove('open');
+  }));
+
+  const nav = $('#nav .nav-inner');
+  window.addEventListener('scroll', () => {
+    nav.style.borderColor = window.scrollY > 40 ? 'var(--border-hi)' : 'var(--border)';
+  }, { passive: true });
+}
+
+/* ---------------- INIT ---------------- */
+function init() {
+  $('#year').textContent = new Date().getFullYear();
+  loadFavorites();
+  updateFavCount();
+
+  if (window.lucide) lucide.createIcons();
+
+  initNav();
+  initReveal();
+  initSearch(); // Search initializes here
+
+  $$('.open-bundle').forEach(btn => {
+    btn.addEventListener('click', () => openBundle(btn.dataset.bundle));
+  });
+
+  $('#closeBrowser').addEventListener('click', closeBrowser);
+  $('#refreshFolder').addEventListener('click', () => loadCurrentFolder(true));
+
+  $('#favNavBtn').addEventListener('click', openFavorites);
+  $('#favNavBtnMobile').addEventListener('click', () => {
+    $('#mobileMenu').classList.remove('open');
+    $('#hamburger').classList.remove('open');
+    openFavorites();
+  });
+  $('#closeFavorites').addEventListener('click', closeFavorites);
+
+  initPreviewSwipe();
+  $('#modalClose').addEventListener('click', closePreview);
+  $('#modalBackdrop').addEventListener('click', closePreview);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      closePreview();
+    }
+    if ($('#previewModal').classList.contains('open') && !e.target.closest('input, textarea')) {
+      if (e.key === 'ArrowRight') stepPreview(1);
+      else if (e.key === 'ArrowLeft') stepPreview(-1);
+    }
+  });
+}
+
+document.addEventListener('DOMContentLoaded', init);
+
+</script>
+<script>
+/* Visual-only effects (no app logic touched) */
+(function(){try{
+const $=s=>document.querySelector(s);
+const bar=$('#progress');
+const onScroll=()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.setProperty('--sp',h>0?Math.min(scrollY/h,1):0)};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+document.addEventListener('pointerdown',e=>{const t=e.target.closest('.btn,.icon-btn,.nav-link-btn');if(!t)return;const r=t.getBoundingClientRect(),d=Math.max(r.width,r.height)*2,s=document.createElement('span');s.className='ripple';s.style.cssText='width:'+d+'px;height:'+d+'px;left:'+(e.clientX-r.left-d/2)+'px;top:'+(e.clientY-r.top-d/2)+'px';t.appendChild(s);s.addEventListener('animationend',()=>s.remove())});
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+document.querySelectorAll('.bundle-card').forEach(c=>{
+c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',x*8+'deg');c.style.setProperty('--rx',-y*8+'deg');c.style.setProperty('--mx',(x+.5)*100+'%');c.style.setProperty('--my',(y+.5)*100+'%')});
+c.addEventListener('pointerleave',()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')})});
+const g=$('#cursorGlow');addEventListener('pointermove',e=>{g.style.setProperty('--cx',e.clientX+'px');g.style.setProperty('--cy',e.clientY+'px')},{passive:true})}
+const ph=$('#playhead'),tc=$('#timecode');
+if(ph&&tc){const D=9000,rm=matchMedia('(prefers-reduced-motion:reduce)').matches,pad=n=>String(n).padStart(2,'0');
+const f=t=>{const p=rm?.35:(t%D)/D;ph.style.left=p*100+'%';const fr=Math.floor(p*D/1000*30);tc.textContent='00:00:'+pad(Math.floor(fr/30))+':'+pad(fr%30);if(!rm)requestAnimationFrame(f)};requestAnimationFrame(f)}
+}catch(e){}})();
+</script>
+</body>
+</html>
